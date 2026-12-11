@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+An engineer may have a good solver and still send it the wrong inputs.
+
+00:00:07.000 --> 00:00:14.000
+This workbench gives four tools one front door and keeps a record of what ran.
+
+00:00:14.000 --> 00:00:16.000
+Choose the pipeline example.
+
+00:00:16.000 --> 00:00:24.000
+The request supplies a fifty-kilometre pipe, a five-hundred-millimetre bore, absolute inlet pressure,
+
+00:00:24.000 --> 00:00:26.000
+temperature, flow and roughness.
+
+00:00:26.000 --> 00:00:31.000
+The Hub validates the operating point before execution.
+
+00:00:31.000 --> 00:00:37.000
+The isothermal H2PipeBench calculation returns a pressure loss of about 0.093515 megapascals.
+
+00:00:37.000 --> 00:00:41.000
+The chart shows absolute pressure at fifty-one locations.
+
+00:00:41.000 --> 00:00:46.000
+Subtract the outlet from the inlet to check the loss.
+
+00:00:46.000 --> 00:00:48.000
+Download the JSON report.
+
+00:00:48.000 --> 00:00:52.000
+It preserves the input quantities, units, results and sample series.
+
+00:00:52.000 --> 00:00:59.000
+Comparing every point with the direct solver checks this interface for the tested configuration.
+
+00:00:59.000 --> 00:01:02.000
+Switch to the heatwave cooling comparison.
+
+00:01:02.000 --> 00:01:07.000
+ThermoAI runs the options under the same seed.
+
+00:01:07.000 --> 00:01:14.000
+The physics controller uses about 295.43 kilowatt-hours with zero sampled minutes outside the limits.
+
+00:01:14.000 --> 00:01:20.000
+Now ask about a motor drawing seven kilowatts for three hours.
+
+00:01:20.000 --> 00:01:25.000
+The Copilot adapter returns twenty-one kilowatt-hours and a source.
+
+00:01:25.000 --> 00:01:28.000
+The Hub uses the existing calculator.
+
+00:01:28.000 --> 00:01:31.000
+Condition c03 takes a different path.
+
+00:01:31.000 --> 00:01:36.000
+The adapter reads a verified microscopy benchmark archive.
+
+00:01:36.000 --> 00:01:42.000
+The displayed overlap difference comes from twenty synthetic images already evaluated.
+
+00:01:42.000 --> 00:01:45.000
+The router selects a typed adapter.
+
+00:01:45.000 --> 00:01:48.000
+Missing quantities trigger a question.
+
+00:01:48.000 --> 00:01:54.000
+The browser worker executes supported Python functions on the visitor’s device,
+
+00:01:54.000 --> 00:01:59.000
+then hands a structured result back to the interface.
+
+00:01:59.000 --> 00:02:05.000
+The revised deterministic path passed all thirty repeated integration cases.
+
+00:02:05.000 --> 00:02:09.000
+The earlier local-model route passed fourteen.
+
+00:02:09.000 --> 00:02:14.000
+The measured difference informed the public routing choice.
+
+00:02:14.000 --> 00:02:18.000
+These checks show that the tools connect faithfully.
+
+00:02:18.000 --> 00:02:24.000
+An industrial deployment would also need representative user requests and independent physical measurements.
+

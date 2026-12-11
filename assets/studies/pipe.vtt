@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+A pipeline engineer supplies geometry, hydrogen flow and inlet conditions.
+
+00:00:05.000 --> 00:00:12.000
+The default example is fifty kilometres long with a five-hundred-millimetre bore and eight megapascals absolute inlet
+
+00:00:12.000 --> 00:00:13.000
+pressure.
+
+00:00:13.000 --> 00:00:15.000
+Run the coupled example.
+
+00:00:15.000 --> 00:00:23.000
+The outlet pressure is 7.912069 megapascals and the outlet temperature is 286.420 kelvin.
+
+00:00:23.000 --> 00:00:26.000
+The drop is 87.931 kilopascals.
+
+00:00:26.000 --> 00:00:34.000
+The two profiles show where the gas loses pressure and how its temperature approaches the surroundings.
+
+00:00:34.000 --> 00:00:38.000
+Both refer to this run’s saved inputs.
+
+00:00:38.000 --> 00:00:44.000
+Shorten only the pipe to forty kilometres and run again.
+
+00:00:44.000 --> 00:00:48.000
+The pressure loss falls to 70.760 kilopascals.
+
+00:00:48.000 --> 00:00:52.000
+The outlet is warmer here, at 288.244 kelvin.
+
+00:00:52.000 --> 00:00:57.000
+The interface sends the inputs to the public scientific package.
+
+00:00:57.000 --> 00:01:04.000
+Gas properties feed a steady momentum equation and, in the coupled model, an energy equation.
+
+00:01:04.000 --> 00:01:08.000
+A numerical integrator advances along the pipe.
+
+00:01:08.000 --> 00:01:13.000
+Reference profiles and conservation checks can catch numerical regressions.
+
+00:01:13.000 --> 00:01:18.000
+Independent measurements would be needed to establish field accuracy.
+
+00:01:18.000 --> 00:01:22.000
+This is a research tool for exploring assumptions.
+

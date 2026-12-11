@@ -1,0 +1,23 @@
+0:00 – 0:13
+A chiller moves heat using electricity. Both rates can be expressed in kilowatts, so a short engineering question can contain the right numbers for the wrong calculation.
+
+0:13 – 0:28
+Enter twelve kilowatts of heat removal for five hours. That specifies sixty kilowatt-hours of heat moved. The assistant asks for the coefficient of performance, or COP.
+
+0:28 – 0:44
+Repeat the whole question with COP three. At this operating point each unit of electricity moves three units of heat. Twelve divided by three gives four kilowatts of electrical input.
+
+0:44 – 0:58
+Four kilowatts for five hours gives twenty kilowatt-hours. Open the sources or download the Markdown report. A colleague can follow the same measurements, units and arithmetic.
+
+0:58 – 1:12
+Ask about an electricity tariff. The two engineering notes contain no price data, so the public assistant reports that the question falls outside its scope.
+
+1:12 – 1:29
+Rules choose a documented action. SQLite retrieves a note, or the parser normalises power and time for a Python calculation. A separate native language model can propose a route.
+
+1:29 – 1:46
+On the frozen questions, the updated rules passed sixty-five of seventy, up from thirty-seven. They completed thirty-three of thirty-six supported calculations. All thirty-three returned values matched their references.
+
+1:46 – 2:03
+Both revised engines earned the same score. Three complete requests still received clarification. A note question and an unsupported request also missed their target. This is a project-authored evaluation.

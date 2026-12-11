@@ -1,0 +1,26 @@
+0:00 – 0:14
+A data centre turns electricity into heat. In this experiment a facilities engineer can replay the same twelve hours and change how the cooling system responds.
+
+0:14 – 0:29
+With the normal seed-57 workload, look at energy and temperature together. The rule uses 315.6 kilowatt-hours. All three controllers keep the sampled temperatures inside their limits.
+
+0:29 – 0:42
+Raise the ambient temperature offset by three degrees and run again. The weather changes while the workload seed stays fixed. The dashboard updates the simulated measurements.
+
+0:42 – 0:57
+Move along the temperature history. The forecast looks thirty minutes ahead from the selected observation. Its shaded range was calibrated on healthy equipment.
+
+0:57 – 1:11
+Reset the weather offset and select cooling failure. At the replay point the warning identifies a change in equipment condition. The healthy forecast range is less informative here.
+
+1:11 – 1:24
+Compare the minutes outside limits. In this failure episode the rule records 340 minutes and the hybrid records 355. A low electricity total alone would hide the overheating.
+
+1:24 – 1:41
+Two heat balances store energy in the room and servers. Simulated sensors feed forecasting and fault detection. A controller chooses a feasible cooling command, which changes the next plant state.
+
+1:41 – 1:57
+On fourteen held-out synthetic episodes, average temperature error falls from 0.431 degrees with nominal physics to 0.066 with the hybrid. Ridge with the same features reaches 0.065.
+
+1:57 – 2:13
+After charging both controllers for recovery, the hybrid used 0.009 kilowatt-hours less than the conventional 25-degree rule on average. The uncertainty interval crosses zero. Site savings remain an open measurement question.

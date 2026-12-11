@@ -1,0 +1,17 @@
+0:00 – 0:14
+Dimitris Pasias is a mechanical engineering PhD working across scientific machine learning and engineering software. These five public projects make their inputs, methods and checks visible.
+
+0:14 – 0:30
+ThermoAI replays synthetic data-centre conditions. Better temperature forecasts did not establish consistent energy savings against a matched conventional controller. The prediction and the engineering decision are evaluated separately.
+
+0:30 – 0:45
+Engineering AI Hub connects four tools through validated inputs. Its pipeline adapter reproduced all fifty-one native pressure samples for a documented operating point.
+
+0:45 – 1:00
+Engineering AI Copilot asks for missing measurements before estimating electricity use. With twelve kilowatts of cooling, five hours and COP three, it returns twenty kilowatt-hours.
+
+1:00 – 1:15
+H2PipeBench solves steady hydrogen flow. Change the length and inspect how pressure and temperature respond. Its release includes numerical references and reproducible profiles.
+
+1:15 – 1:30
+MicroStructAI lets a researcher inspect a proposed cell boundary before extracting shape measurements. Visit each case study to run the example, inspect the source and see the evidence limits.

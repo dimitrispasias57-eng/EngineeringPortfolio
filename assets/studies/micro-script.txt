@@ -1,0 +1,17 @@
+0:00 – 0:12
+A cell outline determines which pixels contribute to area and shape. Open the native research demo and load its built-in artificial ring. This uses a synthetic example.
+
+0:12 – 0:25
+Compare the original crop, filled mask, overlay and contour. A mask labels pixels as belonging to the object. The outline makes boundary errors easier to see.
+
+0:25 – 0:37
+There is one available mask and zero human-approved observations. The app withholds morphology until a reviewer inspects the image and records a usable decision.
+
+0:37 – 0:52
+The native path uses a frozen neural network followed by edge refinement and quality checks. A separate benchmark generates synthetic masks and compares global and local thresholding.
+
+0:52 – 1:06
+Across 480 synthetic images, mean intersection-over-union was about 0.582 for global Otsu and 0.643 for local Gaussian. The better method depended on the image condition.
+
+1:06 – 1:18
+These results help an imaging team ask how illumination and noise affect overlap. One artificial ring cannot establish clinical accuracy or recover mechanical properties from a single image.

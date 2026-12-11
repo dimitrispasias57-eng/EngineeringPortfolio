@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+A data centre turns electricity into heat.
+
+00:00:04.000 --> 00:00:14.000
+In this experiment a facilities engineer can replay the same twelve hours and change how the cooling system responds.
+
+00:00:14.000 --> 00:00:20.000
+With the normal seed-57 workload, look at energy and temperature together.
+
+00:00:20.000 --> 00:00:23.000
+The rule uses 315.6 kilowatt-hours.
+
+00:00:23.000 --> 00:00:29.000
+All three controllers keep the sampled temperatures inside their limits.
+
+00:00:29.000 --> 00:00:35.000
+Raise the ambient temperature offset by three degrees and run again.
+
+00:00:35.000 --> 00:00:39.000
+The weather changes while the workload seed stays fixed.
+
+00:00:39.000 --> 00:00:42.000
+The dashboard updates the simulated measurements.
+
+00:00:42.000 --> 00:00:45.000
+Move along the temperature history.
+
+00:00:45.000 --> 00:00:52.000
+The forecast looks thirty minutes ahead from the selected observation.
+
+00:00:52.000 --> 00:00:57.000
+Its shaded range was calibrated on healthy equipment.
+
+00:00:57.000 --> 00:01:01.000
+Reset the weather offset and select cooling failure.
+
+00:01:01.000 --> 00:01:07.000
+At the replay point the warning identifies a change in equipment condition.
+
+00:01:07.000 --> 00:01:11.000
+The healthy forecast range is less informative here.
+
+00:01:11.000 --> 00:01:13.000
+Compare the minutes outside limits.
+
+00:01:13.000 --> 00:01:20.000
+In this failure episode the rule records 340 minutes and the hybrid records 355.
+
+00:01:20.000 --> 00:01:24.000
+A low electricity total alone would hide the overheating.
+
+00:01:24.000 --> 00:01:30.000
+Two heat balances store energy in the room and servers.
+
+00:01:30.000 --> 00:01:34.000
+Simulated sensors feed forecasting and fault detection.
+
+00:01:34.000 --> 00:01:41.000
+A controller chooses a feasible cooling command, which changes the next plant state.
+
+00:01:41.000 --> 00:01:44.000
+On fourteen held-out synthetic episodes,
+
+00:01:44.000 --> 00:01:53.000
+average temperature error falls from 0.431 degrees with nominal physics to 0.066 with the hybrid.
+
+00:01:53.000 --> 00:01:57.000
+Ridge with the same features reaches 0.065.
+
+00:01:57.000 --> 00:02:00.000
+After charging both controllers for recovery,
+
+00:02:00.000 --> 00:02:07.000
+the hybrid used 0.009 kilowatt-hours less than the conventional 25-degree rule on average.
+
+00:02:07.000 --> 00:02:09.000
+The uncertainty interval crosses zero.
+
+00:02:09.000 --> 00:02:13.000
+Site savings remain an open measurement question.
+

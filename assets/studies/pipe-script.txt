@@ -1,0 +1,17 @@
+0:00 – 0:13
+A pipeline engineer supplies geometry, hydrogen flow and inlet conditions. The default example is fifty kilometres long with a five-hundred-millimetre bore and eight megapascals absolute inlet pressure.
+
+0:13 – 0:26
+Run the coupled example. The outlet pressure is 7.912069 megapascals and the outlet temperature is 286.420 kelvin. The drop is 87.931 kilopascals.
+
+0:26 – 0:38
+The two profiles show where the gas loses pressure and how its temperature approaches the surroundings. Both refer to this run’s saved inputs.
+
+0:38 – 0:52
+Shorten only the pipe to forty kilometres and run again. The pressure loss falls to 70.760 kilopascals. The outlet is warmer here, at 288.244 kelvin.
+
+0:52 – 1:08
+The interface sends the inputs to the public scientific package. Gas properties feed a steady momentum equation and, in the coupled model, an energy equation. A numerical integrator advances along the pipe.
+
+1:08 – 1:22
+Reference profiles and conservation checks can catch numerical regressions. Independent measurements would be needed to establish field accuracy. This is a research tool for exploring assumptions.
