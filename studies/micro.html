@@ -58,8 +58,8 @@
               href="https://microstructai-native-rbc-v11.streamlit.app/"
               class="button"
               >Open live demo</a
-            ><a href="#first-look">Beginner video · 1:44</a
-            ><a href="#walkthrough" class="">Watch walkthrough · 1:18</a
+            ><a href="#first-look">Beginner video · 2:21</a
+            ><a href="#walkthrough" class="">Watch walkthrough · 2:23</a
             ><a href="../assets/studies/micro.pdf" class=""
               >Download case study (PDF)</a
             ><a
@@ -139,47 +139,25 @@
                 class="button"
                 >Launch MicroStructAI</a
               >
-              <p class="sub">Caption-narrated · 1:18 · English</p>
+              <p class="sub">2:23 · English synthetic narration and captions</p>
             </div>
           </div>
           <details>
             <summary>Read the transcript and narration script</summary>
             <ol class="transcript">
-              <li>
-                <span class="ts">0:00</span> A cell outline determines which
-                pixels contribute to area and shape. Open the native research
-                demo and load its built-in artificial ring. This uses a
-                synthetic example.
-              </li>
-              <li>
-                <span class="ts">0:12</span> Compare the original crop, filled
-                mask, overlay and contour. A mask labels pixels as belonging to
-                the object. The outline makes boundary errors easier to see.
-              </li>
-              <li>
-                <span class="ts">0:25</span> There is one available mask and
-                zero human-approved observations. The app withholds morphology
-                until a reviewer inspects the image and records a usable
-                decision.
-              </li>
-              <li>
-                <span class="ts">0:37</span> The native path uses a frozen
-                neural network followed by edge refinement and quality checks. A
-                separate benchmark generates synthetic masks and compares global
-                and local thresholding.
-              </li>
-              <li>
-                <span class="ts">0:52</span> Across 480 synthetic images, mean
-                intersection-over-union was about 0.582 for global Otsu and
-                0.643 for local Gaussian. The better method depended on the
-                image condition.
-              </li>
-              <li>
-                <span class="ts">1:06</span> These results help an imaging team
-                ask how illumination and noise affect overlap. One artificial
-                ring cannot establish clinical accuracy or recover mechanical
-                properties from a single image.
-              </li>
+              <li><span class="ts">0:00</span> A researcher measuring a cell&#x27;s area first needs a trustworthy boundary. An error around the edge changes which pixels count towards the measurement.</li>
+              <li><span class="ts">0:10</span> This public demonstration uses an artificial ring. It lets us inspect the software workflow without using a person&#x27;s specimen.</li>
+              <li><span class="ts">0:20</span> Compare the original crop, the filled mask and the overlay. A mask labels the pixels that belong to the object.</li>
+              <li><span class="ts">0:29</span> Look closely at the edge. A filled region can look convincing even if the boundary includes neighbouring pixels.</li>
+              <li><span class="ts">0:38</span> The demo has one proposed mask and zero approved observations. The app withholds shape measurements until a reviewer records a usable decision.</li>
+              <li><span class="ts">0:49</span> The released model expects a centred, 96 by 96 pixel, eight-bit grayscale differential phase contrast crop of one red blood cell. Its trained U-Net estimates the probability that each pixel belongs to the cell.</li>
+              <li><span class="ts">1:05</span> A threshold of one half turns that map into a candidate region. Component selection and edge refinement give the reviewer an outline to inspect.</li>
+              <li><span class="ts">1:16</span> A separate benchmark compares two brightness-based rules on synthetic images with known masks. Those results do not score or train the U-Net.</li>
+              <li><span class="ts">1:27</span> The score is intersection over union: shared pixels divided by all pixels in either mask. One means perfect overlap.</li>
+              <li><span class="ts">1:37</span> Global Otsu chooses one brightness cutoff across the image. The local Gaussian method changes the cutoff using a weighted neighbourhood around each pixel.</li>
+              <li><span class="ts">1:48</span> Across 480 synthetic images, average overlap was 0.582 for global Otsu and 0.643 for local Gaussian thresholding. The ranking changed with the image conditions.</li>
+              <li><span class="ts">2:04</span> An imaging team could use this test to investigate sensitivity to uneven lighting and noise, and the native interface to review proposed boundaries.</li>
+              <li><span class="ts">2:14</span> A score on synthetic shapes cannot establish clinical accuracy or reveal the mechanical properties of a cell from one image.</li>
             </ol>
             <a href="../assets/studies/micro-script.txt" class=""
               >Download English script</a
@@ -198,7 +176,7 @@
           </video>
           <div>
             <p>Trace a pretend ring, colour in its shape and see what a person needs to check.</p>
-            <p class="sub">1:44 · English synthetic narration and captions</p>
+            <p class="sub">2:21 · English synthetic narration and captions</p>
             <a href="../assets/beginner/micro.mp4" download>Download the video (MP4)</a>
           </div>
         </div>
@@ -206,19 +184,22 @@
           <summary>Read the beginner video transcript</summary>
           <ol class="transcript">
               <li><span class="ts">0:00</span> Can a computer trace a tiny shape?</li>
-              <li><span class="ts">0:04</span> Try drawing a circle in the air with your finger. You just traced the edge of a shape.</li>
-              <li><span class="ts">0:11</span> Scientists do something like that in pictures of tiny things, such as red blood cells.</li>
-              <li><span class="ts">0:18</span> MicroStructAI is a computer helper that tries to trace an edge. Today we give it a pretend picture of a ring.</li>
-              <li><span class="ts">0:27</span> Imagine the picture is made from lots of little squares, like a mosaic.</li>
-              <li><span class="ts">0:33</span> The helper picks the squares it thinks belong to the shape. Colour them in and you get what scientists call a mask.</li>
-              <li><span class="ts">0:42</span> The outside edge of the coloured patch is its outline. Now we have a line we can lay over the first picture.</li>
-              <li><span class="ts">0:50</span> This is the real app with the pretend ring. First you see the picture, then the filled shape, then one laid over the other.</li>
-              <li><span class="ts">1:00</span> Does the coloured edge follow the ring all the way around? Someone needs to look closely.</li>
-              <li><span class="ts">1:07</span> Here the computer has suggested one shape. A person still has to check it before the app releases measurements.</li>
-              <li><span class="ts">1:16</span> Here is a different game we use to test ways of finding shapes. We draw pretend pictures and keep the answer shapes.</li>
-              <li><span class="ts">1:26</span> Then we lay a computer&#x27;s shape over an answer shape. The more the two cover the same squares, the closer the match.</li>
-              <li><span class="ts">1:35</span> A good match on a pretend picture helps us test the software. It cannot tell us whether a person is healthy.</li>
-          </ol>
+              <li><span class="ts">0:03</span> Draw a circle in the air with your finger. You just traced the edge of a shape.</li>
+              <li><span class="ts">0:10</span> Scientists trace tiny shapes in pictures, including pictures of red blood cells, the little cells that carry oxygen around your body.</li>
+              <li><span class="ts">0:20</span> MicroStructAI helps find an edge. Today we give it a picture of a made-up ring so we can see how the tool works.</li>
+              <li><span class="ts">0:29</span> Imagine practising with pictures that already have outlines. You try tracing one yourself, then compare your line with the example.</li>
+              <li><span class="ts">0:39</span> One kind of program that learns from examples is called a neural network. During practice, it uses pictures with reference outlines to improve its guesses.</li>
+              <li><span class="ts">0:51</span> The app uses what it already learned to suggest a shape in a new picture. A person still checks the suggestion.</li>
+              <li><span class="ts">1:00</span> Look closely at a digital picture. It is made of tiny squares called pixels.</li>
+              <li><span class="ts">1:07</span> The helper marks the squares it thinks are inside the edge. That filled-in picture is called a mask.</li>
+              <li><span class="ts">1:14</span> The outside of the filled area is its outline. If the edge is right, a researcher can count the squares inside to measure the area.</li>
+              <li><span class="ts">1:24</span> Here is the original ring on the left. The middle shows the filled-in guess. On the right you can see that guess laid over the ring.</li>
+              <li><span class="ts">1:34</span> Does the coloured edge follow the ring all the way around? Someone needs to look closely.</li>
+              <li><span class="ts">1:41</span> Here the computer has suggested one shape. A person has to check it before the app lets us use its measurements.</li>
+              <li><span class="ts">1:50</span> Here is a separate test. We make pretend pictures and keep the answer shapes. Then we try two ways of finding the shapes by how bright the squares are.</li>
+              <li><span class="ts">2:02</span> Lay a guess over the answer shape. Count the squares they share, then compare that with all the squares in either shape.</li>
+              <li><span class="ts">2:11</span> This helps a researcher see when a tool misses an edge. A pretend picture cannot tell us whether a person is healthy.</li>
+            </ol>
           <a href="../assets/beginner/micro-script.txt" download>Download the English narration script</a>
         </details>
       </section>

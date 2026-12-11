@@ -3,26 +3,26 @@ English synthetic narration
 
 0:00  What if a helper needs one more clue?
 
-0:04  Imagine a little motor turning a wheel. It uses electricity while it runs.
+0:03  Picture a motor turning a little wheel. It uses electricity for as long as it spins.
 
-0:11  If I tell you how fast it uses electricity, can you tell me how much it used altogether? What is our missing clue?
+0:10  We know how quickly the motor uses electricity. What else do we need to know to count how much it used?
 
-0:20  Time! Running for three hours uses more than running for just one hour at the same steady power.
+0:18  Time! If it keeps drawing electricity at the same rate, running for three hours uses three times as much as running for one hour.
 
-0:28  Here is a motor that uses seven blocks of energy each hour. Each block stands for one kilowatt-hour.
+0:29  This motor draws seven kilowatts of electrical power. Picture seven energy blocks for each hour. Each block stands for one kilowatt-hour.
 
-0:36  After one hour we have seven. After two we have fourteen. After three we have twenty-one.
+0:40  Count the blocks: seven in the first hour, seven more in the second, and seven more in the third. That makes twenty-one.
 
-0:45  The Copilot uses a calculator to do that counting. If we leave out the time, it can ask us how long the motor ran.
+0:50  The Copilot uses a calculator for this job. If it knows the power but the time is missing, it can ask how long the motor ran.
 
-0:55  Here is the real Copilot asking for a clue about a cooling machine. This machine uses electricity to move heat out of a room.
+1:01  Now a machine is moving heat out of a room. It moves twelve blocks of heat every hour. In five hours, that makes sixty blocks of heat moved.
 
-1:05  How much heat can it move for each bit of electricity it uses? The helper needs that number.
+1:12  We want to know how much electricity the machine used. See how the helper asks how much heat it can move for each block of electricity?
 
-1:12  In this example, the machine moves three bits of heat for each bit of electricity. Now the helper can finish the sum.
+1:22  We tell it the missing number is three. Each block of electricity lets this machine move three blocks of heat.
 
-1:22  Look at the answer. Moving sixty blocks of heat took twenty blocks of electricity in our example.
+1:31  Look at the answer. Sixty blocks of heat divided by three gives twenty blocks of electricity. Each block is the same size: one kilowatt-hour.
 
-1:30  How can we check? Three groups of twenty make sixty. And we can open the note that explains the rule.
+1:43  We can check it backwards. Twenty blocks of electricity, times three blocks of heat for each one, gives sixty blocks of heat moved.
 
-1:39  For a question its notes cover, the helper can point to the page. If the clues are missing, asking a question is a good answer.
+1:53  The source note explains the rule. A facilities team could use this helper to check an energy estimate and see exactly where the answer came from.

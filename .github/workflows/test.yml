@@ -17,7 +17,7 @@ jobs:
       - run: .venv/bin/python -m playwright install --with-deps chromium
       - name: Run numerical and visitor checks
         run: |
-          .venv/bin/python -m http.server 8795 --bind 127.0.0.1 &
+          .venv/bin/python verification/serve.py 8795 &
           trap 'kill $!' EXIT
           curl --retry 5 --retry-connrefused --retry-delay 1 --fail http://127.0.0.1:8795/ >/dev/null
           .venv/bin/python verification/browser.py http://127.0.0.1:8795/

@@ -1,40 +1,118 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.625
+00:00:00.000 --> 00:00:03.875
 How do we keep a room of computers cool?
 
-00:00:04.625 --> 00:00:11.750
-Have you ever felt the warm air coming out of a computer? That warmth has to go somewhere.
+00:00:03.875 --> 00:00:07.879
+Have you ever felt warm air coming out of
+a computer?
 
-00:00:11.750 --> 00:00:18.500
-Now picture a whole room full of busy computers. All of them are making heat.
+00:00:07.879 --> 00:00:12.000
+Some of the electricity it uses ends up as
+heat.
 
-00:00:18.500 --> 00:00:26.750
-ThermoAI makes a pretend room inside a computer. We can try things there and see what happens.
+00:00:12.000 --> 00:00:15.909
+A data centre is a building full of
+computers.
 
-00:00:26.750 --> 00:00:35.500
-Let's give our pretend room a hot afternoon. The computers have jobs to do, and a cooler carries heat away.
+00:00:15.909 --> 00:00:20.750
+When many computers work together, they
+can make a lot of heat.
 
-00:00:35.500 --> 00:00:43.500
-One cooling rule waits until the room gets warm. Another looks ahead and can start cooling sooner.
+00:00:20.750 --> 00:00:24.759
+ThermoAI builds a make-believe room on a
+computer.
 
-00:00:43.500 --> 00:00:51.250
-We can play the very same afternoon twice. That makes it fair to compare the two rules.
+00:00:24.759 --> 00:00:31.125
+Engineers call this a simulation. We can
+try a change there first.
 
-00:00:51.250 --> 00:00:59.375
-Here is the real app showing its pretend room. The line tells us how warm the room is as time goes by.
+00:00:31.125 --> 00:00:34.214
+Let's give our room a hot afternoon.
 
-00:00:59.375 --> 00:01:07.500
-It can also make a guess about how warm the room will be in half an hour. That guess is called a forecast.
+00:00:34.214 --> 00:00:38.375
+A cooler carries heat away while the
+computers are busy.
 
-00:01:07.500 --> 00:01:14.250
-We check a guess by waiting until that time in the pretend day and seeing how close it came.
+00:00:38.375 --> 00:00:41.294
+One rule uses what is happening now to
+choose how
 
-00:01:14.250 --> 00:01:23.250
-Imagine switching the cooler off all day. It would use less electricity. What might happen to the computers?
+00:00:41.294 --> 00:00:46.250
+much cooling to use. Another also looks
+ahead.
 
-00:01:23.250 --> 00:01:31.375
-They could get too hot! So we count both the electricity used and how long the room gets too warm.
+00:00:46.250 --> 00:00:51.309
+Play the same afternoon twice, with the
+same jobs and weather.
 
-00:01:31.375 --> 00:01:41.625
-In our pretend days, a better guess about temperature did not clearly save electricity. A real room would need its own checks.
+00:00:51.309 --> 00:00:55.500
+What changes when we change only the
+cooling rule?
+
+00:00:55.500 --> 00:00:59.684
+First we give the computer rules about how
+heat moves.
+
+00:00:59.684 --> 00:01:03.750
+They make a first guess about how warm the
+room will get.
+
+00:01:03.750 --> 00:01:07.224
+Then we show it lots of make-believe days.
+
+00:01:07.224 --> 00:01:11.375
+It sees how far each guess was from what
+happened next.
+
+00:01:11.375 --> 00:01:14.874
+It learns a way to adjust its next guess.
+
+00:01:14.874 --> 00:01:19.500
+Learning a pattern from examples is called
+machine learning.
+
+00:01:19.500 --> 00:01:22.889
+Here is the app. Follow the solid line.
+
+00:01:22.889 --> 00:01:27.000
+It shows what a pretend thermometer has
+already measured.
+
+00:01:27.000 --> 00:01:30.489
+The dashed line looks half an hour ahead.
+
+00:01:30.489 --> 00:01:34.375
+That guess about the future is called a
+forecast.
+
+00:01:34.375 --> 00:01:39.839
+Keep the weather, computer work and cooler
+setting the same as in our guess.
+
+00:01:39.839 --> 00:01:44.625
+Then compare the guess with what the
+pretend thermometer reads later.
+
+00:01:44.625 --> 00:01:50.974
+Imagine switching the cooler off. That
+would use less electricity for cooling.
+
+00:01:50.974 --> 00:01:53.875
+What might happen to the computers?
+
+00:01:53.875 --> 00:01:58.754
+They could get too hot. So we check two
+things: how much
+
+00:01:58.754 --> 00:02:03.875
+electricity the cooler used, and how long
+it got too warm.
+
+00:02:03.875 --> 00:02:09.439
+A better guess did not clearly save
+electricity in these tests. Engineers
+
+00:02:09.439 --> 00:02:14.750
+could use the pretend room to choose what
+to try and measure in a real one.

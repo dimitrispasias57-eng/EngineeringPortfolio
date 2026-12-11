@@ -1,17 +1,28 @@
-0:00 – 0:13
-A pipeline engineer supplies geometry, hydrogen flow and inlet conditions. The default example is fifty kilometres long with a five-hundred-millimetre bore and eight megapascals absolute inlet pressure.
+H2PipeBench | Technical film
+English synthetic narration
 
-0:13 – 0:26
-Run the coupled example. The outlet pressure is 7.912069 megapascals and the outlet temperature is 286.420 kelvin. The drop is 87.931 kilopascals.
+0:00  H2PipeBench helps engineers explore how pipe geometry and inlet conditions affect steady hydrogen flow. The calculation assumes a horizontal pipe carrying pure hydrogen.
 
-0:26 – 0:38
-The two profiles show where the gas loses pressure and how its temperature approaches the surroundings. Both refer to this run’s saved inputs.
+0:13  Start with the default coupled model: fifty kilometres long, internal diameter five hundred millimetres, inlet pressure eight megapascals absolute.
 
-0:38 – 0:52
-Shorten only the pipe to forty kilometres and run again. The pressure loss falls to 70.760 kilopascals. The outlet is warmer here, at 288.244 kelvin.
+0:25  Run the model. The outlet is about 7.912 megapascals absolute and 286.42 kelvin. The drop is about 87.93 kilopascals.
 
-0:52 – 1:08
-The interface sends the inputs to the public scientific package. Gas properties feed a steady momentum equation and, in the coupled model, an energy equation. A numerical integrator advances along the pipe.
+0:40  Absolute pressure is measured from vacuum. Pressure drop is the difference between the inlet and outlet.
 
-1:08 – 1:22
-Reference profiles and conservation checks can catch numerical regressions. Independent measurements would be needed to establish field accuracy. This is a research tool for exploring assumptions.
+0:48  Read distance along the horizontal axis. Pressure falls along this pipe as friction resists the moving gas.
+
+0:57  Switch to temperature. Heat passes through the wall, and in this case the gas cools as it approaches the surroundings.
+
+1:07  Shorten only the pipe to forty kilometres. Keep the inlet, mass flow, diameter and surroundings the same.
+
+1:16  The predicted drop falls to about 70.76 kilopascals. The outlet is warmer, about 288.24 kelvin. These are results for this operating point.
+
+1:31  CoolProp supplies real-gas properties for hydrogen. The coupled model solves a momentum balance for pressure and an energy balance for temperature.
+
+1:42  An adaptive numerical integrator, DOP853, advances both quantities along the pipe, adjusting the length of its steps to control numerical error.
+
+1:54  The isothermal option instead holds temperature fixed. Use the model whose assumptions fit the engineering question.
+
+2:03  Stored reference profiles and conservation checks can catch numerical or software regressions.
+
+2:10  An engineer can use the tool to compare scenarios. Establishing field accuracy would require independent pressure and temperature measurements.

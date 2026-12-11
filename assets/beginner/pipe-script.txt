@@ -3,26 +3,26 @@ English synthetic narration
 
 0:00  What happens inside a long pipe?
 
-0:04  Picture a balloon full of air. The air inside pushes on the rubber. We call that push over a patch of the wall pressure.
+0:03  Picture a balloon full of air. The air pushes against the rubber. Pressure tells us how hard the gas pushes on each little patch.
 
-0:13  Gas in a pipe pushes on the walls too. This project studies a very light gas called hydrogen.
+0:13  Gas pushes on the inside of a pipe too. This program studies a light gas called hydrogen.
 
-0:21  It makes a pretend pipe inside a computer so we can follow the gas from one end to the other.
+0:21  We make a pretend pipe inside the computer. We can explore it without touching a real pipe.
 
-0:28  We tell the program how long the pipe is, how wide it is, and how much gas flows in.
+0:28  We tell the program how long the pipe is, how wide it is, and how much gas flows in each second.
 
-0:36  The moving gas rubs against the wall. In our example the gas pushes a little less hard as it travels.
+0:36  It follows rules about how gas moves and how heat travels. People wrote those rules using physics, the study of how things work.
 
-0:44  Heat can move through the pipe wall too. If the surroundings are cooler, warm gas can cool down along the way.
+0:46  The wall resists the moving gas. In our example the gas pushes a little less hard farther along. Heat can also pass out through the wall.
 
-0:53  This picture comes from the real program. The left side is where the gas goes in. The right side is where it comes out.
+0:58  Start on the left of the graph, where the gas goes in. Move your finger to the right, towards the far end.
 
-1:03  Follow the curved line with your finger. It shows the gas getting cooler as it travels through this pretend pipe.
+1:06  This line slopes down. In this pretend pipe the surroundings are cooler, and the gas comes out cooler than it went in.
 
-1:11  The app draws another line for pressure. That is how we can look at both warmth and push along the same pipe.
+1:16  Now look at the pressure graph. It slopes down too. This time the line tells us about the push on the pipe wall.
 
-1:20  What if we keep the gas coming in just the same, but give it a shorter pipe to travel through?
+1:26  What if we keep the gas flowing in just the same, but give it a shorter pipe to travel through?
 
-1:27  We tried fifty kilometres and then forty. In the shorter pipe, the gas lost less pressure and came out a little warmer.
+1:32  We tried fifty kilometres and then forty. In the shorter pipe the gas lost less pressure and came out a little warmer.
 
-1:36  Those are answers for our pretend pipes. To know how a real one behaves, engineers would measure it and compare.
+1:41  Those are results for our pretend pipes. Engineers could compare designs this way, then measure a real pipe to check their predictions.

@@ -3,26 +3,26 @@ English synthetic narration
 
 0:00  Which helper should do this job?
 
-0:03  Imagine a box of tools. You pick a tool by looking at the job you want to do.
+0:03  Imagine a helper standing by a toolbox. You tell the helper your job. It picks a tool that can do it.
 
-0:10  The Hub is like that box. You ask it a question, and it picks a computer tool for the job.
+0:12  The Hub is that helper. It follows rules to send your question to a computer program. You only have to ask in one place.
 
-0:18  One tool works with pipes, one with cooling, one with energy questions, and one looks up saved picture results.
+0:22  One program studies pipes, one studies cooling, one answers energy questions, and one finds saved results from picture experiments.
 
-0:28  Let's ask about gas moving through a pipe. How long is the pipe? How wide is it?
+0:33  Suppose gas flows through a pipe. Will it push as hard at the far end? We call how hard it pushes on each bit of wall its pressure.
 
-0:36  Those numbers matter. A helper with a missing number can ask us for it before doing the sums.
+0:44  The pipe tool needs clues, including the pipe's length and width. If a number is missing, the Hub can ask for it.
 
-0:44  With the numbers in place, the Hub sends them to the pipe tool. The pipe tool works out how the push of the gas changes.
+0:53  Once it has the clues, the Hub passes them to the pipe tool. The tool works out the pressure along the pipe.
 
-0:54  This is the answer on the real screen. Follow the line from left to right, like walking from one end of the pipe to the other.
+1:02  Follow the line from left to right. That is like going from the start of the pipe to the end.
 
-1:03  The line goes down. In this example the gas pushes less hard at the far end.
+1:09  The line goes down. In this example, the gas pushes less hard on the same size patch of wall at the far end.
 
-1:10  We can save a little report. It keeps the numbers we put in and the answer we got together.
+1:18  See the download button? It saves a report that keeps our starting numbers and the tool's answer together.
 
-1:18  How could we check that the Hub passed the numbers along correctly? We could give them straight to the pipe tool too.
+1:27  How could we check the helper? Give the same numbers straight to the pipe tool, then compare both answers.
 
-1:26  We tried that. The two paths gave the same answer at all fifty-one places we checked in the pretend pipe.
+1:35  We checked fifty-one places along the pretend pipe. At each place the answer through the Hub matched the answer straight from the tool.
 
-1:34  That checks the handoff. To check a real pipe, engineers would need measurements from the pipe itself.
+1:45  That tells us the numbers got through correctly. An engineer needs measurements from a real pipe to see how closely the model matches it.

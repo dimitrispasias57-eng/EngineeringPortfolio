@@ -1,44 +1,91 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Dimitris Pasias is a mechanical engineering PhD working across scientific machine learning and engineering software.
+00:00:00.000 --> 00:00:05.284
+Dimitris Pasias holds a PhD in mechanical
+engineering.
 
-00:00:08.000 --> 00:00:14.000
-These five public projects make their inputs, methods and checks visible.
+00:00:05.284 --> 00:00:09.763
+This portfolio is for teams building
+scientific machine learning,
 
-00:00:14.000 --> 00:00:17.000
-ThermoAI replays synthetic data-centre conditions.
+00:00:09.763 --> 00:00:13.073
+applied AI and engineering software.
 
-00:00:17.000 --> 00:00:25.000
-Better temperature forecasts did not establish consistent energy savings against a matched conventional controller.
+00:00:13.073 --> 00:00:17.250
+Each example includes a way to check the
+result.
 
-00:00:25.000 --> 00:00:30.000
-The prediction and the engineering decision are evaluated separately.
+00:00:17.250 --> 00:00:21.219
+ThermoAI simulates cooling in a data
+centre.
 
-00:00:30.000 --> 00:00:36.000
-Engineering AI Hub connects four tools through validated inputs.
+00:00:21.219 --> 00:00:26.253
+A learned correction improved temperature
+forecasts over physics alone.
 
-00:00:36.000 --> 00:00:45.000
-Its pipeline adapter reproduced all fifty-one native pressure samples for a documented operating point.
+00:00:26.253 --> 00:00:32.000
+The comparison with a conventional
+controller left energy savings uncertain.
 
-00:00:45.000 --> 00:00:52.000
-Engineering AI Copilot asks for missing measurements before estimating electricity use.
+00:00:32.000 --> 00:00:36.779
+Engineering AI Hub connects four tools
+through checked inputs.
 
-00:00:52.000 --> 00:01:00.000
-With twelve kilowatts of cooling, five hours and COP three, it returns twenty kilowatt-hours.
+00:00:36.779 --> 00:00:40.123
+Its pipeline adapter reproduced all
+fifty-one pressures
 
-00:01:00.000 --> 00:01:03.000
-H2PipeBench solves steady hydrogen flow.
+00:00:40.123 --> 00:00:45.000
+from a direct run of the same solver at
+one operating point.
 
-00:01:03.000 --> 00:01:10.000
-Change the length and inspect how pressure and temperature respond.
+00:00:45.000 --> 00:00:49.129
+Engineering AI Copilot asks for missing
+information,
 
-00:01:10.000 --> 00:01:15.000
-Its release includes numerical references and reproducible profiles.
+00:00:49.129 --> 00:00:54.033
+retrieves engineering notes and uses a
+calculator. Twelve kilowatts
 
-00:01:15.000 --> 00:01:22.000
-MicroStructAI lets a researcher inspect a proposed cell boundary before extracting shape measurements.
+00:00:54.033 --> 00:00:59.250
+of cooling for five hours means sixty
+kilowatt-hours of heat removed.
 
-00:01:22.000 --> 00:01:30.000
-Visit each case study to run the example, inspect the source and see the evidence limits.
+00:00:59.250 --> 00:01:02.209
+With a coefficient of performance of
+three,
 
+00:01:02.209 --> 00:01:07.000
+the example uses twenty kilowatt-hours of
+electricity.
+
+00:01:07.000 --> 00:01:12.889
+H2PipeBench predicts steady hydrogen
+pressure and temperature along a pipe.
+
+00:01:12.889 --> 00:01:16.458
+Change its length to compare two operating
+scenarios,
+
+00:01:16.458 --> 00:01:20.750
+then inspect the profiles and numerical
+checks.
+
+00:01:20.750 --> 00:01:23.944
+MicroStructAI proposes a cell outline for
+a
+
+00:01:23.944 --> 00:01:27.493
+researcher to review before measuring its
+shape.
+
+00:01:27.493 --> 00:01:32.750
+Its separate synthetic benchmark compares
+ways of finding boundaries.
+
+00:01:32.750 --> 00:01:35.344
+Each case study has a working example,
+
+00:01:35.344 --> 00:01:40.000
+source code and a record of what the tests
+establish.

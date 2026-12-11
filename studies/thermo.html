@@ -54,8 +54,8 @@
           </p>
           <div class="actions">
             <a href="../thermo/" class="button">Open live demo</a
-            ><a href="#first-look">Beginner video · 1:42</a
-            ><a href="#walkthrough" class="">Watch walkthrough · 2:13</a
+            ><a href="#first-look">Beginner video · 2:15</a
+            ><a href="#walkthrough" class="">Watch walkthrough · 3:54</a
             ><a href="../assets/studies/thermo.pdf" class=""
               >Download case study (PDF)</a
             ><a href="https://github.com/dimitrispasias57-eng/ThermoAI" class=""
@@ -130,66 +130,34 @@
                 the forecast and time outside limits.
               </p>
               <a href="../thermo/" class="button">Launch ThermoAI</a>
-              <p class="sub">Caption-narrated · 2:13 · English</p>
+              <p class="sub">3:54 · English synthetic narration and captions</p>
             </div>
           </div>
           <details>
             <summary>Read the transcript and narration script</summary>
             <ol class="transcript">
-              <li>
-                <span class="ts">0:00</span> A data centre turns electricity
-                into heat. In this experiment a facilities engineer can replay
-                the same twelve hours and change how the cooling system
-                responds.
-              </li>
-              <li>
-                <span class="ts">0:14</span> With the normal seed-57 workload,
-                look at energy and temperature together. The rule uses 315.6
-                kilowatt-hours. All three controllers keep the sampled
-                temperatures inside their limits.
-              </li>
-              <li>
-                <span class="ts">0:29</span> Raise the ambient temperature
-                offset by three degrees and run again. The weather changes while
-                the workload seed stays fixed. The dashboard updates the
-                simulated measurements.
-              </li>
-              <li>
-                <span class="ts">0:42</span> Move along the temperature history.
-                The forecast looks thirty minutes ahead from the selected
-                observation. Its shaded range was calibrated on healthy
-                equipment.
-              </li>
-              <li>
-                <span class="ts">0:57</span> Reset the weather offset and select
-                cooling failure. At the replay point the warning identifies a
-                change in equipment condition. The healthy forecast range is
-                less informative here.
-              </li>
-              <li>
-                <span class="ts">1:11</span> Compare the minutes outside limits.
-                In this failure episode the rule records 340 minutes and the
-                hybrid records 355. A low electricity total alone would hide the
-                overheating.
-              </li>
-              <li>
-                <span class="ts">1:24</span> Two heat balances store energy in
-                the room and servers. Simulated sensors feed forecasting and
-                fault detection. A controller chooses a feasible cooling
-                command, which changes the next plant state.
-              </li>
-              <li>
-                <span class="ts">1:41</span> On fourteen held-out synthetic
-                episodes, average temperature error falls from 0.431 degrees
-                with nominal physics to 0.066 with the hybrid. Ridge with the
-                same features reaches 0.065.
-              </li>
-              <li>
-                <span class="ts">1:57</span> After charging both controllers for
-                recovery, the hybrid used 0.009 kilowatt-hours less than the
-                conventional 25-degree rule on average. The uncertainty interval
-                crosses zero. Site savings remain an open measurement question.
-              </li>
+              <li><span class="ts">0:00</span> A facilities engineer faces two questions. Can the coolers keep the servers within temperature limits, and how much electricity will they use?</li>
+              <li><span class="ts">0:11</span> ThermoAI builds a computer model of a room and its servers. Here we can replay twelve hours of workload and weather under three cooling strategies.</li>
+              <li><span class="ts">0:22</span> Start with normal operation. Seed 57 selects the same pattern of inputs each time we run this example.</li>
+              <li><span class="ts">0:31</span> The conventional rule uses 315.6 kilowatt-hours of cooling electricity. All three strategies stay within the sampled temperature limits on this run.</li>
+              <li><span class="ts">0:43</span> Increase the outdoor temperature by three degrees Celsius and rerun. Keep the workload and seed fixed.</li>
+              <li><span class="ts">0:51</span> Changing one input gives an engineer a fairer way to test how the simulated system responds to hotter weather.</li>
+              <li><span class="ts">0:59</span> Choose a time on the graph. Use the observations up to that point to forecast room temperature thirty minutes ahead.</li>
+              <li><span class="ts">1:08</span> The shaded band shows forecast uncertainty calibrated on simulated healthy equipment. It needs a separate check when the cooler fails.</li>
+              <li><span class="ts">1:18</span> Reset the weather and select cooling failure. Reduced cooling capacity changes the temperatures the sensors report.</li>
+              <li><span class="ts">1:27</span> The warning flags unusual behaviour. The cooler now operates outside the healthy calibration conditions, so the forecast band can miss the actual temperature.</li>
+              <li><span class="ts">1:39</span> Compare the time outside the limits as well as the electricity used. In this fault run the rule records 340 minutes outside limits; the hybrid records 355.</li>
+              <li><span class="ts">1:53</span> A failed cooler can draw less electricity while the room overheats. Counting energy alone would reward the wrong outcome.</li>
+              <li><span class="ts">2:03</span> Two coupled heat balances describe how the room and servers store heat and exchange it with each other and their surroundings.</li>
+              <li><span class="ts">2:11</span> For training, we use simulated room and server readings, workload, outdoor temperature and cooling commands.</li>
+              <li><span class="ts">2:19</span> A ridge regression learns the difference between the next observed temperatures and the one-step physics prediction.</li>
+              <li><span class="ts">2:27</span> At runtime we add that learned correction to the physics prediction and repeat the step to look ahead.</li>
+              <li><span class="ts">2:33</span> The controller checks possible cooling settings against temperature limits and energy use. A fault flag, missing readings or inputs outside the training range can trigger a fallback to the conventional rule.</li>
+              <li><span class="ts">2:48</span> We scored thirty-minute forecasts on fourteen held-out synthetic episodes. Mean absolute error is the average size of the miss, regardless of its direction.</li>
+              <li><span class="ts">3:00</span> Mean absolute error was 0.431 degrees Celsius for physics and 0.066 for the hybrid. Ridge regression using the same engineered features reached 0.065.</li>
+              <li><span class="ts">3:15</span> Each controller handed its final state to the same six-hour recovery procedure. Counting that electricity brings the systems towards comparable temperatures and reduces the advantage of leaving heat stored at the end.</li>
+              <li><span class="ts">3:29</span> Against the conventional rule set to 25 degrees Celsius, the hybrid averaged 0.009 kilowatt-hours less per episode. The paired 95 percent interval includes both an increase and a decrease.</li>
+              <li><span class="ts">3:45</span> An operator could use this experiment to plan a field test with measured temperatures, workload and cooling electricity.</li>
             </ol>
             <a href="../assets/studies/thermo-script.txt" class=""
               >Download English script</a
@@ -208,7 +176,7 @@
           </video>
           <div>
             <p>Play one hot afternoon twice and see what happens when the computers get warm.</p>
-            <p class="sub">1:42 · English synthetic narration and captions</p>
+            <p class="sub">2:15 · English synthetic narration and captions</p>
             <a href="../assets/beginner/thermo.mp4" download>Download the video (MP4)</a>
           </div>
         </div>
@@ -216,19 +184,22 @@
           <summary>Read the beginner video transcript</summary>
           <ol class="transcript">
               <li><span class="ts">0:00</span> How do we keep a room of computers cool?</li>
-              <li><span class="ts">0:04</span> Have you ever felt the warm air coming out of a computer? That warmth has to go somewhere.</li>
-              <li><span class="ts">0:11</span> Now picture a whole room full of busy computers. All of them are making heat.</li>
-              <li><span class="ts">0:18</span> ThermoAI makes a pretend room inside a computer. We can try things there and see what happens.</li>
-              <li><span class="ts">0:26</span> Let&#x27;s give our pretend room a hot afternoon. The computers have jobs to do, and a cooler carries heat away.</li>
-              <li><span class="ts">0:35</span> One cooling rule waits until the room gets warm. Another looks ahead and can start cooling sooner.</li>
-              <li><span class="ts">0:43</span> We can play the very same afternoon twice. That makes it fair to compare the two rules.</li>
-              <li><span class="ts">0:51</span> Here is the real app showing its pretend room. The line tells us how warm the room is as time goes by.</li>
-              <li><span class="ts">0:59</span> It can also make a guess about how warm the room will be in half an hour. That guess is called a forecast.</li>
-              <li><span class="ts">1:07</span> We check a guess by waiting until that time in the pretend day and seeing how close it came.</li>
-              <li><span class="ts">1:14</span> Imagine switching the cooler off all day. It would use less electricity. What might happen to the computers?</li>
-              <li><span class="ts">1:23</span> They could get too hot! So we count both the electricity used and how long the room gets too warm.</li>
-              <li><span class="ts">1:31</span> In our pretend days, a better guess about temperature did not clearly save electricity. A real room would need its own checks.</li>
-          </ol>
+              <li><span class="ts">0:03</span> Have you ever felt warm air coming out of a computer? Some of the electricity it uses ends up as heat.</li>
+              <li><span class="ts">0:12</span> A data centre is a building full of computers. When many computers work together, they can make a lot of heat.</li>
+              <li><span class="ts">0:20</span> ThermoAI builds a make-believe room on a computer. Engineers call this a simulation. We can try a change there first.</li>
+              <li><span class="ts">0:31</span> Let&#x27;s give our room a hot afternoon. A cooler carries heat away while the computers are busy.</li>
+              <li><span class="ts">0:38</span> One rule uses what is happening now to choose how much cooling to use. Another also looks ahead.</li>
+              <li><span class="ts">0:46</span> Play the same afternoon twice, with the same jobs and weather. What changes when we change only the cooling rule?</li>
+              <li><span class="ts">0:55</span> First we give the computer rules about how heat moves. They make a first guess about how warm the room will get.</li>
+              <li><span class="ts">1:03</span> Then we show it lots of make-believe days. It sees how far each guess was from what happened next.</li>
+              <li><span class="ts">1:11</span> It learns a way to adjust its next guess. Learning a pattern from examples is called machine learning.</li>
+              <li><span class="ts">1:19</span> Here is the app. Follow the solid line. It shows what a pretend thermometer has already measured.</li>
+              <li><span class="ts">1:27</span> The dashed line looks half an hour ahead. That guess about the future is called a forecast.</li>
+              <li><span class="ts">1:34</span> Keep the weather, computer work and cooler setting the same as in our guess. Then compare the guess with what the pretend thermometer reads later.</li>
+              <li><span class="ts">1:44</span> Imagine switching the cooler off. That would use less electricity for cooling. What might happen to the computers?</li>
+              <li><span class="ts">1:53</span> They could get too hot. So we check two things: how much electricity the cooler used, and how long it got too warm.</li>
+              <li><span class="ts">2:03</span> A better guess did not clearly save electricity in these tests. Engineers could use the pretend room to choose what to try and measure in a real one.</li>
+            </ol>
           <a href="../assets/beginner/thermo-script.txt" download>Download the English narration script</a>
         </details>
       </section>

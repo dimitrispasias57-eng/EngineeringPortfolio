@@ -3,26 +3,32 @@ English synthetic narration
 
 0:00  Can a computer trace a tiny shape?
 
-0:04  Try drawing a circle in the air with your finger. You just traced the edge of a shape.
+0:03  Draw a circle in the air with your finger. You just traced the edge of a shape.
 
-0:11  Scientists do something like that in pictures of tiny things, such as red blood cells.
+0:10  Scientists trace tiny shapes in pictures, including pictures of red blood cells, the little cells that carry oxygen around your body.
 
-0:18  MicroStructAI is a computer helper that tries to trace an edge. Today we give it a pretend picture of a ring.
+0:20  MicroStructAI helps find an edge. Today we give it a picture of a made-up ring so we can see how the tool works.
 
-0:27  Imagine the picture is made from lots of little squares, like a mosaic.
+0:29  Imagine practising with pictures that already have outlines. You try tracing one yourself, then compare your line with the example.
 
-0:33  The helper picks the squares it thinks belong to the shape. Colour them in and you get what scientists call a mask.
+0:39  One kind of program that learns from examples is called a neural network. During practice, it uses pictures with reference outlines to improve its guesses.
 
-0:42  The outside edge of the coloured patch is its outline. Now we have a line we can lay over the first picture.
+0:51  The app uses what it already learned to suggest a shape in a new picture. A person still checks the suggestion.
 
-0:50  This is the real app with the pretend ring. First you see the picture, then the filled shape, then one laid over the other.
+1:00  Look closely at a digital picture. It is made of tiny squares called pixels.
 
-1:00  Does the coloured edge follow the ring all the way around? Someone needs to look closely.
+1:07  The helper marks the squares it thinks are inside the edge. That filled-in picture is called a mask.
 
-1:07  Here the computer has suggested one shape. A person still has to check it before the app releases measurements.
+1:14  The outside of the filled area is its outline. If the edge is right, a researcher can count the squares inside to measure the area.
 
-1:16  Here is a different game we use to test ways of finding shapes. We draw pretend pictures and keep the answer shapes.
+1:24  Here is the original ring on the left. The middle shows the filled-in guess. On the right you can see that guess laid over the ring.
 
-1:26  Then we lay a computer's shape over an answer shape. The more the two cover the same squares, the closer the match.
+1:34  Does the coloured edge follow the ring all the way around? Someone needs to look closely.
 
-1:35  A good match on a pretend picture helps us test the software. It cannot tell us whether a person is healthy.
+1:41  Here the computer has suggested one shape. A person has to check it before the app lets us use its measurements.
+
+1:50  Here is a separate test. We make pretend pictures and keep the answer shapes. Then we try two ways of finding the shapes by how bright the squares are.
+
+2:02  Lay a guess over the answer shape. Count the squares they share, then compare that with all the squares in either shape.
+
+2:11  This helps a researcher see when a tool misses an edge. A pretend picture cannot tell us whether a person is healthy.

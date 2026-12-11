@@ -1,53 +1,110 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.000
-A pipeline engineer supplies geometry, hydrogen flow and inlet conditions.
+00:00:00.000 --> 00:00:04.359
+H2PipeBench helps engineers explore how
+pipe geometry
 
-00:00:05.000 --> 00:00:12.000
-The default example is fifty kilometres long with a five-hundred-millimetre bore and eight megapascals absolute inlet
+00:00:04.359 --> 00:00:08.233
+and inlet conditions affect steady
+hydrogen flow.
 
-00:00:12.000 --> 00:00:13.000
-pressure.
+00:00:08.233 --> 00:00:13.375
+The calculation assumes a horizontal pipe
+carrying pure hydrogen.
 
-00:00:13.000 --> 00:00:15.000
-Run the coupled example.
+00:00:13.375 --> 00:00:17.999
+Start with the default coupled model:
+fifty kilometres long,
 
-00:00:15.000 --> 00:00:23.000
-The outlet pressure is 7.912069 megapascals and the outlet temperature is 286.420 kelvin.
+00:00:17.999 --> 00:00:21.148
+internal diameter five hundred
+millimetres,
 
-00:00:23.000 --> 00:00:26.000
-The drop is 87.931 kilopascals.
+00:00:21.148 --> 00:00:25.375
+inlet pressure eight megapascals absolute.
 
-00:00:26.000 --> 00:00:34.000
-The two profiles show where the gas loses pressure and how its temperature approaches the surroundings.
+00:00:25.375 --> 00:00:33.758
+Run the model. The outlet is about 7.912
+megapascals absolute and
 
-00:00:34.000 --> 00:00:38.000
-Both refer to this run’s saved inputs.
+00:00:33.758 --> 00:00:40.375
+286.42 kelvin. The drop is about 87.93
+kilopascals.
 
-00:00:38.000 --> 00:00:44.000
-Shorten only the pipe to forty kilometres and run again.
+00:00:40.375 --> 00:00:44.029
+Absolute pressure is measured from vacuum.
 
-00:00:44.000 --> 00:00:48.000
-The pressure loss falls to 70.760 kilopascals.
+00:00:44.029 --> 00:00:48.750
+Pressure drop is the difference between
+the inlet and outlet.
 
-00:00:48.000 --> 00:00:52.000
-The outlet is warmer here, at 288.244 kelvin.
+00:00:48.750 --> 00:00:52.494
+Read distance along the horizontal axis.
 
-00:00:52.000 --> 00:00:57.000
-The interface sends the inputs to the public scientific package.
+00:00:52.494 --> 00:00:57.500
+Pressure falls along this pipe as friction
+resists the moving gas.
 
-00:00:57.000 --> 00:01:04.000
-Gas properties feed a steady momentum equation and, in the coupled model, an energy equation.
+00:00:57.500 --> 00:01:01.949
+Switch to temperature. Heat passes through
+the wall,
 
-00:01:04.000 --> 00:01:08.000
-A numerical integrator advances along the pipe.
+00:01:01.949 --> 00:01:07.000
+and in this case the gas cools as it
+approaches the surroundings.
 
-00:01:08.000 --> 00:01:13.000
-Reference profiles and conservation checks can catch numerical regressions.
+00:01:07.000 --> 00:01:11.884
+Shorten only the pipe to forty kilometres.
+Keep the inlet,
 
-00:01:13.000 --> 00:01:18.000
-Independent measurements would be needed to establish field accuracy.
+00:01:11.884 --> 00:01:16.250
+mass flow, diameter and surroundings the
+same.
 
-00:01:18.000 --> 00:01:22.000
-This is a research tool for exploring assumptions.
+00:01:16.250 --> 00:01:23.713
+The predicted drop falls to about 70.76
+kilopascals. The outlet is warmer,
 
+00:01:23.713 --> 00:01:31.500
+about 288.24 kelvin. These are results for
+this operating point.
+
+00:01:31.500 --> 00:01:37.199
+CoolProp supplies real-gas properties for
+hydrogen. The coupled model solves
+
+00:01:37.199 --> 00:01:42.000
+a momentum balance for pressure and an
+energy balance for temperature.
+
+00:01:42.000 --> 00:01:49.683
+An adaptive numerical integrator, DOP853,
+advances both quantities along the pipe,
+
+00:01:49.683 --> 00:01:54.125
+adjusting the length of its steps to
+control numerical error.
+
+00:01:54.125 --> 00:01:58.549
+The isothermal option instead holds
+temperature fixed.
+
+00:01:58.549 --> 00:02:03.375
+Use the model whose assumptions fit the
+engineering question.
+
+00:02:03.375 --> 00:02:06.604
+Stored reference profiles and conservation
+checks
+
+00:02:06.604 --> 00:02:10.500
+can catch numerical or software
+regressions.
+
+00:02:10.500 --> 00:02:15.829
+An engineer can use the tool to compare
+scenarios. Establishing field
+
+00:02:15.829 --> 00:02:21.250
+accuracy would require independent
+pressure and temperature measurements.

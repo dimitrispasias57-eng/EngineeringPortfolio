@@ -1,17 +1,18 @@
-0:00 – 0:14
-Dimitris Pasias is a mechanical engineering PhD working across scientific machine learning and engineering software. These five public projects make their inputs, methods and checks visible.
+Engineering portfolio | Technical film
+English synthetic narration
 
-0:14 – 0:30
-ThermoAI replays synthetic data-centre conditions. Better temperature forecasts did not establish consistent energy savings against a matched conventional controller. The prediction and the engineering decision are evaluated separately.
+0:00  Dimitris Pasias holds a PhD in mechanical engineering. This portfolio is for teams building scientific machine learning, applied AI and engineering software. Each example includes a way to check the result.
 
-0:30 – 0:45
-Engineering AI Hub connects four tools through validated inputs. Its pipeline adapter reproduced all fifty-one native pressure samples for a documented operating point.
+0:17  ThermoAI simulates cooling in a data centre. A learned correction improved temperature forecasts over physics alone. The comparison with a conventional controller left energy savings uncertain.
 
-0:45 – 1:00
-Engineering AI Copilot asks for missing measurements before estimating electricity use. With twelve kilowatts of cooling, five hours and COP three, it returns twenty kilowatt-hours.
+0:32  Engineering AI Hub connects four tools through checked inputs. Its pipeline adapter reproduced all fifty-one pressures from a direct run of the same solver at one operating point.
 
-1:00 – 1:15
-H2PipeBench solves steady hydrogen flow. Change the length and inspect how pressure and temperature respond. Its release includes numerical references and reproducible profiles.
+0:45  Engineering AI Copilot asks for missing information, retrieves engineering notes and uses a calculator. Twelve kilowatts of cooling for five hours means sixty kilowatt-hours of heat removed.
 
-1:15 – 1:30
-MicroStructAI lets a researcher inspect a proposed cell boundary before extracting shape measurements. Visit each case study to run the example, inspect the source and see the evidence limits.
+0:59  With a coefficient of performance of three, the example uses twenty kilowatt-hours of electricity.
+
+1:07  H2PipeBench predicts steady hydrogen pressure and temperature along a pipe. Change its length to compare two operating scenarios, then inspect the profiles and numerical checks.
+
+1:20  MicroStructAI proposes a cell outline for a researcher to review before measuring its shape. Its separate synthetic benchmark compares ways of finding boundaries.
+
+1:32  Each case study has a working example, source code and a record of what the tests establish.

@@ -1,17 +1,28 @@
-0:00 – 0:12
-A cell outline determines which pixels contribute to area and shape. Open the native research demo and load its built-in artificial ring. This uses a synthetic example.
+MicroStructAI | Technical film
+English synthetic narration
 
-0:12 – 0:25
-Compare the original crop, filled mask, overlay and contour. A mask labels pixels as belonging to the object. The outline makes boundary errors easier to see.
+0:00  A researcher measuring a cell's area first needs a trustworthy boundary. An error around the edge changes which pixels count towards the measurement.
 
-0:25 – 0:37
-There is one available mask and zero human-approved observations. The app withholds morphology until a reviewer inspects the image and records a usable decision.
+0:10  This public demonstration uses an artificial ring. It lets us inspect the software workflow without using a person's specimen.
 
-0:37 – 0:52
-The native path uses a frozen neural network followed by edge refinement and quality checks. A separate benchmark generates synthetic masks and compares global and local thresholding.
+0:20  Compare the original crop, the filled mask and the overlay. A mask labels the pixels that belong to the object.
 
-0:52 – 1:06
-Across 480 synthetic images, mean intersection-over-union was about 0.582 for global Otsu and 0.643 for local Gaussian. The better method depended on the image condition.
+0:29  Look closely at the edge. A filled region can look convincing even if the boundary includes neighbouring pixels.
 
-1:06 – 1:18
-These results help an imaging team ask how illumination and noise affect overlap. One artificial ring cannot establish clinical accuracy or recover mechanical properties from a single image.
+0:38  The demo has one proposed mask and zero approved observations. The app withholds shape measurements until a reviewer records a usable decision.
+
+0:49  The released model expects a centred, 96 by 96 pixel, eight-bit grayscale differential phase contrast crop of one red blood cell. Its trained U-Net estimates the probability that each pixel belongs to the cell.
+
+1:05  A threshold of one half turns that map into a candidate region. Component selection and edge refinement give the reviewer an outline to inspect.
+
+1:16  A separate benchmark compares two brightness-based rules on synthetic images with known masks. Those results do not score or train the U-Net.
+
+1:27  The score is intersection over union: shared pixels divided by all pixels in either mask. One means perfect overlap.
+
+1:37  Global Otsu chooses one brightness cutoff across the image. The local Gaussian method changes the cutoff using a weighted neighbourhood around each pixel.
+
+1:48  Across 480 synthetic images, average overlap was 0.582 for global Otsu and 0.643 for local Gaussian thresholding. The ranking changed with the image conditions.
+
+2:04  An imaging team could use this test to investigate sensitivity to uneven lighting and noise, and the native interface to review proposed boundaries.
+
+2:14  A score on synthetic shapes cannot establish clinical accuracy or reveal the mechanical properties of a cell from one image.

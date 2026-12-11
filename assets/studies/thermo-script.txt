@@ -1,26 +1,46 @@
-0:00 – 0:14
-A data centre turns electricity into heat. In this experiment a facilities engineer can replay the same twelve hours and change how the cooling system responds.
+ThermoAI | Technical film
+English synthetic narration
 
-0:14 – 0:29
-With the normal seed-57 workload, look at energy and temperature together. The rule uses 315.6 kilowatt-hours. All three controllers keep the sampled temperatures inside their limits.
+0:00  A facilities engineer faces two questions. Can the coolers keep the servers within temperature limits, and how much electricity will they use?
 
-0:29 – 0:42
-Raise the ambient temperature offset by three degrees and run again. The weather changes while the workload seed stays fixed. The dashboard updates the simulated measurements.
+0:11  ThermoAI builds a computer model of a room and its servers. Here we can replay twelve hours of workload and weather under three cooling strategies.
 
-0:42 – 0:57
-Move along the temperature history. The forecast looks thirty minutes ahead from the selected observation. Its shaded range was calibrated on healthy equipment.
+0:22  Start with normal operation. Seed 57 selects the same pattern of inputs each time we run this example.
 
-0:57 – 1:11
-Reset the weather offset and select cooling failure. At the replay point the warning identifies a change in equipment condition. The healthy forecast range is less informative here.
+0:31  The conventional rule uses 315.6 kilowatt-hours of cooling electricity. All three strategies stay within the sampled temperature limits on this run.
 
-1:11 – 1:24
-Compare the minutes outside limits. In this failure episode the rule records 340 minutes and the hybrid records 355. A low electricity total alone would hide the overheating.
+0:43  Increase the outdoor temperature by three degrees Celsius and rerun. Keep the workload and seed fixed.
 
-1:24 – 1:41
-Two heat balances store energy in the room and servers. Simulated sensors feed forecasting and fault detection. A controller chooses a feasible cooling command, which changes the next plant state.
+0:51  Changing one input gives an engineer a fairer way to test how the simulated system responds to hotter weather.
 
-1:41 – 1:57
-On fourteen held-out synthetic episodes, average temperature error falls from 0.431 degrees with nominal physics to 0.066 with the hybrid. Ridge with the same features reaches 0.065.
+0:59  Choose a time on the graph. Use the observations up to that point to forecast room temperature thirty minutes ahead.
 
-1:57 – 2:13
-After charging both controllers for recovery, the hybrid used 0.009 kilowatt-hours less than the conventional 25-degree rule on average. The uncertainty interval crosses zero. Site savings remain an open measurement question.
+1:08  The shaded band shows forecast uncertainty calibrated on simulated healthy equipment. It needs a separate check when the cooler fails.
+
+1:18  Reset the weather and select cooling failure. Reduced cooling capacity changes the temperatures the sensors report.
+
+1:27  The warning flags unusual behaviour. The cooler now operates outside the healthy calibration conditions, so the forecast band can miss the actual temperature.
+
+1:39  Compare the time outside the limits as well as the electricity used. In this fault run the rule records 340 minutes outside limits; the hybrid records 355.
+
+1:53  A failed cooler can draw less electricity while the room overheats. Counting energy alone would reward the wrong outcome.
+
+2:03  Two coupled heat balances describe how the room and servers store heat and exchange it with each other and their surroundings.
+
+2:11  For training, we use simulated room and server readings, workload, outdoor temperature and cooling commands.
+
+2:19  A ridge regression learns the difference between the next observed temperatures and the one-step physics prediction.
+
+2:27  At runtime we add that learned correction to the physics prediction and repeat the step to look ahead.
+
+2:33  The controller checks possible cooling settings against temperature limits and energy use. A fault flag, missing readings or inputs outside the training range can trigger a fallback to the conventional rule.
+
+2:48  We scored thirty-minute forecasts on fourteen held-out synthetic episodes. Mean absolute error is the average size of the miss, regardless of its direction.
+
+3:00  Mean absolute error was 0.431 degrees Celsius for physics and 0.066 for the hybrid. Ridge regression using the same engineered features reached 0.065.
+
+3:15  Each controller handed its final state to the same six-hour recovery procedure. Counting that electricity brings the systems towards comparable temperatures and reduces the advantage of leaving heat stored at the end.
+
+3:29  Against the conventional rule set to 25 degrees Celsius, the hybrid averaged 0.009 kilowatt-hours less per episode. The paired 95 percent interval includes both an increase and a decrease.
+
+3:45  An operator could use this experiment to plan a field test with measured temperatures, workload and cooling electricity.

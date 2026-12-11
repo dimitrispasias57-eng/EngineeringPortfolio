@@ -1,40 +1,97 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.875
+00:00:00.000 --> 00:00:03.125
 Which helper should do this job?
 
-00:00:03.875 --> 00:00:10.750
-Imagine a box of tools. You pick a tool by looking at the job you want to do.
+00:00:03.125 --> 00:00:06.864
+Imagine a helper standing by a toolbox.
 
-00:00:10.750 --> 00:00:18.875
-The Hub is like that box. You ask it a question, and it picks a computer tool for the job.
+00:00:06.864 --> 00:00:12.250
+You tell the helper your job. It picks a
+tool that can do it.
 
-00:00:18.875 --> 00:00:28.750
-One tool works with pipes, one with cooling, one with energy questions, and one looks up saved picture results.
+00:00:12.250 --> 00:00:16.784
+The Hub is that helper. It follows rules
+to send your question
 
-00:00:28.750 --> 00:00:36.750
-Let's ask about gas moving through a pipe. How long is the pipe? How wide is it?
+00:00:16.784 --> 00:00:22.375
+to a computer program. You only have to
+ask in one place.
 
-00:00:36.750 --> 00:00:44.250
-Those numbers matter. A helper with a missing number can ask us for it before doing the sums.
+00:00:22.375 --> 00:00:28.899
+One program studies pipes, one studies
+cooling, one answers energy questions,
 
-00:00:44.250 --> 00:00:54.250
-With the numbers in place, the Hub sends them to the pipe tool. The pipe tool works out how the push of the gas changes.
+00:00:28.899 --> 00:00:33.625
+and one finds saved results from picture
+experiments.
 
-00:00:54.250 --> 00:01:03.625
-This is the answer on the real screen. Follow the line from left to right, like walking from one end of the pipe to the other.
+00:00:33.625 --> 00:00:39.814
+Suppose gas flows through a pipe. Will it
+push as hard at the far end?
 
-00:01:03.625 --> 00:01:10.500
-The line goes down. In this example the gas pushes less hard at the far end.
+00:00:39.814 --> 00:00:44.250
+We call how hard it pushes on each bit of
+wall its pressure.
 
-00:01:10.500 --> 00:01:18.125
-We can save a little report. It keeps the numbers we put in and the answer we got together.
+00:00:44.250 --> 00:00:49.574
+The pipe tool needs clues, including the
+pipe's length and width.
 
-00:01:18.125 --> 00:01:26.375
-How could we check that the Hub passed the numbers along correctly? We could give them straight to the pipe tool too.
+00:00:49.574 --> 00:00:53.750
+If a number is missing, the Hub can ask
+for it.
 
-00:01:26.375 --> 00:01:34.750
-We tried that. The two paths gave the same answer at all fifty-one places we checked in the pretend pipe.
+00:00:53.750 --> 00:00:58.779
+Once it has the clues, the Hub passes them
+to the pipe tool.
 
-00:01:34.750 --> 00:01:43.500
-That checks the handoff. To check a real pipe, engineers would need measurements from the pipe itself.
+00:00:58.779 --> 00:01:02.750
+The tool works out the pressure along the
+pipe.
+
+00:01:02.750 --> 00:01:05.864
+Follow the line from left to right.
+
+00:01:05.864 --> 00:01:09.750
+That is like going from the start of the
+pipe to the end.
+
+00:01:09.750 --> 00:01:13.569
+The line goes down. In this example,
+
+00:01:13.569 --> 00:01:18.875
+the gas pushes less hard on the same size
+patch of wall at the far end.
+
+00:01:18.875 --> 00:01:23.209
+See the download button? It saves a report
+that keeps
+
+00:01:23.209 --> 00:01:27.375
+our starting numbers and the tool's answer
+together.
+
+00:01:27.375 --> 00:01:31.064
+How could we check the helper? Give the
+same numbers
+
+00:01:31.064 --> 00:01:35.625
+straight to the pipe tool, then compare
+both answers.
+
+00:01:35.625 --> 00:01:39.809
+We checked fifty-one places along the
+pretend pipe.
+
+00:01:39.809 --> 00:01:45.000
+At each place the answer through the Hub
+matched the answer straight from the tool.
+
+00:01:45.000 --> 00:01:49.549
+That tells us the numbers got through
+correctly. An engineer needs
+
+00:01:49.549 --> 00:01:54.875
+measurements from a real pipe to see how
+closely the model matches it.

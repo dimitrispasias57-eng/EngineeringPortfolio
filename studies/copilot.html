@@ -54,8 +54,8 @@
           </p>
           <div class="actions">
             <a href="../copilot.html" class="button">Open live demo</a
-            ><a href="#first-look">Beginner video · 1:50</a
-            ><a href="#walkthrough" class="">Watch walkthrough · 2:03</a
+            ><a href="#first-look">Beginner video · 2:05</a
+            ><a href="#walkthrough" class="">Watch walkthrough · 2:47</a
             ><a href="../assets/studies/copilot.pdf" class=""
               >Download case study (PDF)</a
             ><a
@@ -133,60 +133,28 @@
               <a href="../copilot.html" class="button"
                 >Launch Engineering AI Copilot</a
               >
-              <p class="sub">Caption-narrated · 2:03 · English</p>
+              <p class="sub">2:47 · English synthetic narration and captions</p>
             </div>
           </div>
           <details>
             <summary>Read the transcript and narration script</summary>
             <ol class="transcript">
-              <li>
-                <span class="ts">0:00</span> A chiller moves heat using
-                electricity. Both rates can be expressed in kilowatts, so a
-                short engineering question can contain the right numbers for the
-                wrong calculation.
-              </li>
-              <li>
-                <span class="ts">0:13</span> Enter twelve kilowatts of heat
-                removal for five hours. That specifies sixty kilowatt-hours of
-                heat moved. The assistant asks for the coefficient of
-                performance, or COP.
-              </li>
-              <li>
-                <span class="ts">0:28</span> Repeat the whole question with COP
-                three. At this operating point each unit of electricity moves
-                three units of heat. Twelve divided by three gives four
-                kilowatts of electrical input.
-              </li>
-              <li>
-                <span class="ts">0:44</span> Four kilowatts for five hours gives
-                twenty kilowatt-hours. Open the sources or download the Markdown
-                report. A colleague can follow the same measurements, units and
-                arithmetic.
-              </li>
-              <li>
-                <span class="ts">0:58</span> Ask about an electricity tariff.
-                The two engineering notes contain no price data, so the public
-                assistant reports that the question falls outside its scope.
-              </li>
-              <li>
-                <span class="ts">1:12</span> Rules choose a documented action.
-                SQLite retrieves a note, or the parser normalises power and time
-                for a Python calculation. A separate native language model can
-                propose a route.
-              </li>
-              <li>
-                <span class="ts">1:29</span> On the frozen questions, the
-                updated rules passed sixty-five of seventy, up from
-                thirty-seven. They completed thirty-three of thirty-six
-                supported calculations. All thirty-three returned values matched
-                their references.
-              </li>
-              <li>
-                <span class="ts">1:46</span> Both revised engines earned the
-                same score. Three complete requests still received
-                clarification. A note question and an unsupported request also
-                missed their target. This is a project-authored evaluation.
-              </li>
+              <li><span class="ts">0:00</span> A chiller moves heat using electricity. Both cooling duty and electrical input can be stated in kilowatts. Confusing the two can give a plausible but wrong bill estimate.</li>
+              <li><span class="ts">0:13</span> This Copilot retrieves engineering notes, asks for missing quantities and sends supported arithmetic to a calculator.</li>
+              <li><span class="ts">0:22</span> Enter twelve kilowatts of cooling for five hours. That tells us the machine removed sixty kilowatt-hours of heat.</li>
+              <li><span class="ts">0:31</span> To estimate electricity, we still need the coefficient of performance, or COP. It is heat removed divided by electrical energy used over the same period.</li>
+              <li><span class="ts">0:43</span> Repeat the question with a constant COP of three. Each unit of electricity now moves three units of heat.</li>
+              <li><span class="ts">0:52</span> Twelve kilowatts of cooling divided by three gives four kilowatts of electrical input.</li>
+              <li><span class="ts">0:59</span> Four kilowatts for five hours gives twenty kilowatt-hours of electricity. The example assumes steady duty and COP over that interval.</li>
+              <li><span class="ts">1:09</span> Download the Markdown report or open its sources. A colleague can check the equation, units and assumptions before comparing the estimate with a meter.</li>
+              <li><span class="ts">1:21</span> Ask for an electricity tariff. The two available notes contain no price data, so the public assistant reports that the question is outside its scope.</li>
+              <li><span class="ts">1:32</span> A method question can search the two notes using SQLite full-text search. BM25 ranks matching passages by the words in the question.</li>
+              <li><span class="ts">1:44</span> For a calculation, Python checks whether the power is thermal or electrical, converts minutes to hours and checks the required inputs.</li>
+              <li><span class="ts">1:54</span> In the native version an optional local language model proposes one of a fixed list of routes. Python checks the choice and the calculator still supplies the number.</li>
+              <li><span class="ts">2:05</span> On seventy frozen, project-authored questions, the updated rules passed sixty-five overall, up from thirty-seven.</li>
+              <li><span class="ts">2:15</span> Of thirty-six supported calculations, thirty-three were completed. All thirty-three returned values matched their references.</li>
+              <li><span class="ts">2:25</span> Both revised engines earned the same score. Three fully specified calculations still prompted a clarification, including a request that expressed time in words.</li>
+              <li><span class="ts">2:37</span> These misses show where the parser needs work. Fresh questions from real users would test how well the results carry over.</li>
             </ol>
             <a href="../assets/studies/copilot-script.txt" class=""
               >Download English script</a
@@ -205,7 +173,7 @@
           </video>
           <div>
             <p>Count a motor’s energy in blocks and find the missing clue in a cooling puzzle.</p>
-            <p class="sub">1:50 · English synthetic narration and captions</p>
+            <p class="sub">2:05 · English synthetic narration and captions</p>
             <a href="../assets/beginner/copilot.mp4" download>Download the video (MP4)</a>
           </div>
         </div>
@@ -213,19 +181,19 @@
           <summary>Read the beginner video transcript</summary>
           <ol class="transcript">
               <li><span class="ts">0:00</span> What if a helper needs one more clue?</li>
-              <li><span class="ts">0:04</span> Imagine a little motor turning a wheel. It uses electricity while it runs.</li>
-              <li><span class="ts">0:11</span> If I tell you how fast it uses electricity, can you tell me how much it used altogether? What is our missing clue?</li>
-              <li><span class="ts">0:20</span> Time! Running for three hours uses more than running for just one hour at the same steady power.</li>
-              <li><span class="ts">0:28</span> Here is a motor that uses seven blocks of energy each hour. Each block stands for one kilowatt-hour.</li>
-              <li><span class="ts">0:36</span> After one hour we have seven. After two we have fourteen. After three we have twenty-one.</li>
-              <li><span class="ts">0:45</span> The Copilot uses a calculator to do that counting. If we leave out the time, it can ask us how long the motor ran.</li>
-              <li><span class="ts">0:55</span> Here is the real Copilot asking for a clue about a cooling machine. This machine uses electricity to move heat out of a room.</li>
-              <li><span class="ts">1:05</span> How much heat can it move for each bit of electricity it uses? The helper needs that number.</li>
-              <li><span class="ts">1:12</span> In this example, the machine moves three bits of heat for each bit of electricity. Now the helper can finish the sum.</li>
-              <li><span class="ts">1:22</span> Look at the answer. Moving sixty blocks of heat took twenty blocks of electricity in our example.</li>
-              <li><span class="ts">1:30</span> How can we check? Three groups of twenty make sixty. And we can open the note that explains the rule.</li>
-              <li><span class="ts">1:39</span> For a question its notes cover, the helper can point to the page. If the clues are missing, asking a question is a good answer.</li>
-          </ol>
+              <li><span class="ts">0:03</span> Picture a motor turning a little wheel. It uses electricity for as long as it spins.</li>
+              <li><span class="ts">0:10</span> We know how quickly the motor uses electricity. What else do we need to know to count how much it used?</li>
+              <li><span class="ts">0:18</span> Time! If it keeps drawing electricity at the same rate, running for three hours uses three times as much as running for one hour.</li>
+              <li><span class="ts">0:29</span> This motor draws seven kilowatts of electrical power. Picture seven energy blocks for each hour. Each block stands for one kilowatt-hour.</li>
+              <li><span class="ts">0:40</span> Count the blocks: seven in the first hour, seven more in the second, and seven more in the third. That makes twenty-one.</li>
+              <li><span class="ts">0:50</span> The Copilot uses a calculator for this job. If it knows the power but the time is missing, it can ask how long the motor ran.</li>
+              <li><span class="ts">1:01</span> Now a machine is moving heat out of a room. It moves twelve blocks of heat every hour. In five hours, that makes sixty blocks of heat moved.</li>
+              <li><span class="ts">1:12</span> We want to know how much electricity the machine used. See how the helper asks how much heat it can move for each block of electricity?</li>
+              <li><span class="ts">1:22</span> We tell it the missing number is three. Each block of electricity lets this machine move three blocks of heat.</li>
+              <li><span class="ts">1:31</span> Look at the answer. Sixty blocks of heat divided by three gives twenty blocks of electricity. Each block is the same size: one kilowatt-hour.</li>
+              <li><span class="ts">1:43</span> We can check it backwards. Twenty blocks of electricity, times three blocks of heat for each one, gives sixty blocks of heat moved.</li>
+              <li><span class="ts">1:53</span> The source note explains the rule. A facilities team could use this helper to check an energy estimate and see exactly where the answer came from.</li>
+            </ol>
           <a href="../assets/beginner/copilot-script.txt" download>Download the English narration script</a>
         </details>
       </section>

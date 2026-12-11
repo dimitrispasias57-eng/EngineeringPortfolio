@@ -54,8 +54,8 @@
           </p>
           <div class="actions">
             <a href="../hub.html" class="button">Open live demo</a
-            ><a href="#first-look">Beginner video · 1:44</a
-            ><a href="#walkthrough" class="">Watch walkthrough · 2:24</a
+            ><a href="#first-look">Beginner video · 1:55</a
+            ><a href="#walkthrough" class="">Watch walkthrough · 3:25</a
             ><a href="../assets/studies/hub.pdf" class=""
               >Download case study (PDF)</a
             ><a
@@ -132,72 +132,33 @@
                 benchmark from the example selector.
               </p>
               <a href="../hub.html" class="button">Launch Engineering AI Hub</a>
-              <p class="sub">Caption-narrated · 2:24 · English</p>
+              <p class="sub">3:25 · English synthetic narration and captions</p>
             </div>
           </div>
           <details>
             <summary>Read the transcript and narration script</summary>
             <ol class="transcript">
-              <li>
-                <span class="ts">0:00</span> An engineer may have a good solver
-                and still send it the wrong inputs. This workbench gives four
-                tools one front door and keeps a record of what ran.
-              </li>
-              <li>
-                <span class="ts">0:14</span> Choose the pipeline example. The
-                request supplies a fifty-kilometre pipe, a
-                five-hundred-millimetre bore, absolute inlet pressure,
-                temperature, flow and roughness. The Hub validates the operating
-                point before execution.
-              </li>
-              <li>
-                <span class="ts">0:31</span> The isothermal H2PipeBench
-                calculation returns a pressure loss of about 0.093515
-                megapascals. The chart shows absolute pressure at fifty-one
-                locations. Subtract the outlet from the inlet to check the loss.
-              </li>
-              <li>
-                <span class="ts">0:46</span> Download the JSON report. It
-                preserves the input quantities, units, results and sample
-                series. Comparing every point with the direct solver checks this
-                interface for the tested configuration.
-              </li>
-              <li>
-                <span class="ts">0:59</span> Switch to the heatwave cooling
-                comparison. ThermoAI runs the options under the same seed. The
-                physics controller uses about 295.43 kilowatt-hours with zero
-                sampled minutes outside the limits.
-              </li>
-              <li>
-                <span class="ts">1:14</span> Now ask about a motor drawing seven
-                kilowatts for three hours. The Copilot adapter returns
-                twenty-one kilowatt-hours and a source. The Hub uses the
-                existing calculator.
-              </li>
-              <li>
-                <span class="ts">1:28</span> Condition c03 takes a different
-                path. The adapter reads a verified microscopy benchmark archive.
-                The displayed overlap difference comes from twenty synthetic
-                images already evaluated.
-              </li>
-              <li>
-                <span class="ts">1:42</span> The router selects a typed adapter.
-                Missing quantities trigger a question. The browser worker
-                executes supported Python functions on the visitor’s device,
-                then hands a structured result back to the interface.
-              </li>
-              <li>
-                <span class="ts">1:59</span> The revised deterministic path
-                passed all thirty repeated integration cases. The earlier
-                local-model route passed fourteen. The measured difference
-                informed the public routing choice.
-              </li>
-              <li>
-                <span class="ts">2:14</span> These checks show that the tools
-                connect faithfully. An industrial deployment would also need
-                representative user requests and independent physical
-                measurements.
-              </li>
+              <li><span class="ts">0:00</span> Engineers often move numbers between separate tools. A missing unit can change the answer before the calculation even begins.</li>
+              <li><span class="ts">0:09</span> The Hub accepts a supported request, selects one of four tools, checks the inputs and records what ran.</li>
+              <li><span class="ts">0:18</span> Select the pipeline example. Length is fifty kilometres, and the inside diameter is five hundred millimetres.</li>
+              <li><span class="ts">0:27</span> The adapter also needs inlet pressure, temperature, flow and wall roughness. It converts the inputs to the units the solver expects.</li>
+              <li><span class="ts">0:38</span> This example holds gas temperature constant. The pressure falls by about 93.5 kilopascals along the pipe.</li>
+              <li><span class="ts">0:48</span> The plotted quantity is absolute pressure at fifty-one positions. Subtract the outlet pressure from the inlet pressure to check the drop.</li>
+              <li><span class="ts">0:59</span> Download the report. It stores the inputs, units and pressure series in a structured text file called JSON.</li>
+              <li><span class="ts">1:08</span> All fifty-one pressures agreed with a direct run of the same solver at these settings. This checks the software connection for that case.</li>
+              <li><span class="ts">1:18</span> Now select the heatwave example. ThermoAI runs the cooling strategies under the same simulated weather and workload.</li>
+              <li><span class="ts">1:27</span> The physics controller uses about 295.43 kilowatt-hours of cooling electricity and spends zero sampled minutes outside the limits on this run.</li>
+              <li><span class="ts">1:39</span> For a motor drawing seven kilowatts of electrical power for three hours, the Hub calls the Copilot calculator.</li>
+              <li><span class="ts">1:47</span> The result is twenty-one kilowatt-hours. Its source note travels with the answer so a colleague can check the rule.</li>
+              <li><span class="ts">1:56</span> The microscopy request takes a different path. Condition C zero three retrieves an existing result for twenty synthetic images.</li>
+              <li><span class="ts">2:06</span> The adapter checks the archive&#x27;s file fingerprint before reading the overlap scores. This request runs no new image analysis.</li>
+              <li><span class="ts">2:16</span> Rules route each supported question to an adapter with defined inputs. Missing required values can trigger a clarification.</li>
+              <li><span class="ts">2:26</span> An adapter translates validated values into the scientific tool’s input format. The same interface can therefore handle a live solver or a saved benchmark record.</li>
+              <li><span class="ts">2:38</span> A browser worker runs the supported Python calculations on the visitor&#x27;s device and returns a report with units and source information.</li>
+              <li><span class="ts">2:47</span> On the same thirty project-authored integration cases, the revised rules passed all thirty. The previously evaluated local model passed fourteen.</li>
+              <li><span class="ts">2:59</span> Those results support the choice of rules for this public interface. New wording and new tools would need fresh tests.</li>
+              <li><span class="ts">3:08</span> An engineering team could use this pattern to connect existing tools and trace each result to its inputs.</li>
+              <li><span class="ts">3:15</span> The solver agreement checks the handoff. Predicting a field installation accurately would require independent measurements.</li>
             </ol>
             <a href="../assets/studies/hub-script.txt" class=""
               >Download English script</a
@@ -216,7 +177,7 @@
           </video>
           <div>
             <p>Pick a helper from a toolbox and follow a question about a long pipe.</p>
-            <p class="sub">1:44 · English synthetic narration and captions</p>
+            <p class="sub">1:55 · English synthetic narration and captions</p>
             <a href="../assets/beginner/hub.mp4" download>Download the video (MP4)</a>
           </div>
         </div>
@@ -224,19 +185,19 @@
           <summary>Read the beginner video transcript</summary>
           <ol class="transcript">
               <li><span class="ts">0:00</span> Which helper should do this job?</li>
-              <li><span class="ts">0:03</span> Imagine a box of tools. You pick a tool by looking at the job you want to do.</li>
-              <li><span class="ts">0:10</span> The Hub is like that box. You ask it a question, and it picks a computer tool for the job.</li>
-              <li><span class="ts">0:18</span> One tool works with pipes, one with cooling, one with energy questions, and one looks up saved picture results.</li>
-              <li><span class="ts">0:28</span> Let&#x27;s ask about gas moving through a pipe. How long is the pipe? How wide is it?</li>
-              <li><span class="ts">0:36</span> Those numbers matter. A helper with a missing number can ask us for it before doing the sums.</li>
-              <li><span class="ts">0:44</span> With the numbers in place, the Hub sends them to the pipe tool. The pipe tool works out how the push of the gas changes.</li>
-              <li><span class="ts">0:54</span> This is the answer on the real screen. Follow the line from left to right, like walking from one end of the pipe to the other.</li>
-              <li><span class="ts">1:03</span> The line goes down. In this example the gas pushes less hard at the far end.</li>
-              <li><span class="ts">1:10</span> We can save a little report. It keeps the numbers we put in and the answer we got together.</li>
-              <li><span class="ts">1:18</span> How could we check that the Hub passed the numbers along correctly? We could give them straight to the pipe tool too.</li>
-              <li><span class="ts">1:26</span> We tried that. The two paths gave the same answer at all fifty-one places we checked in the pretend pipe.</li>
-              <li><span class="ts">1:34</span> That checks the handoff. To check a real pipe, engineers would need measurements from the pipe itself.</li>
-          </ol>
+              <li><span class="ts">0:03</span> Imagine a helper standing by a toolbox. You tell the helper your job. It picks a tool that can do it.</li>
+              <li><span class="ts">0:12</span> The Hub is that helper. It follows rules to send your question to a computer program. You only have to ask in one place.</li>
+              <li><span class="ts">0:22</span> One program studies pipes, one studies cooling, one answers energy questions, and one finds saved results from picture experiments.</li>
+              <li><span class="ts">0:33</span> Suppose gas flows through a pipe. Will it push as hard at the far end? We call how hard it pushes on each bit of wall its pressure.</li>
+              <li><span class="ts">0:44</span> The pipe tool needs clues, including the pipe&#x27;s length and width. If a number is missing, the Hub can ask for it.</li>
+              <li><span class="ts">0:53</span> Once it has the clues, the Hub passes them to the pipe tool. The tool works out the pressure along the pipe.</li>
+              <li><span class="ts">1:02</span> Follow the line from left to right. That is like going from the start of the pipe to the end.</li>
+              <li><span class="ts">1:09</span> The line goes down. In this example, the gas pushes less hard on the same size patch of wall at the far end.</li>
+              <li><span class="ts">1:18</span> See the download button? It saves a report that keeps our starting numbers and the tool&#x27;s answer together.</li>
+              <li><span class="ts">1:27</span> How could we check the helper? Give the same numbers straight to the pipe tool, then compare both answers.</li>
+              <li><span class="ts">1:35</span> We checked fifty-one places along the pretend pipe. At each place the answer through the Hub matched the answer straight from the tool.</li>
+              <li><span class="ts">1:45</span> That tells us the numbers got through correctly. An engineer needs measurements from a real pipe to see how closely the model matches it.</li>
+            </ol>
           <a href="../assets/beginner/hub-script.txt" download>Download the English narration script</a>
         </details>
       </section>

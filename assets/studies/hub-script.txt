@@ -1,29 +1,44 @@
-0:00 – 0:14
-An engineer may have a good solver and still send it the wrong inputs. This workbench gives four tools one front door and keeps a record of what ran.
+Engineering AI Hub | Technical film
+English synthetic narration
 
-0:14 – 0:31
-Choose the pipeline example. The request supplies a fifty-kilometre pipe, a five-hundred-millimetre bore, absolute inlet pressure, temperature, flow and roughness. The Hub validates the operating point before execution.
+0:00  Engineers often move numbers between separate tools. A missing unit can change the answer before the calculation even begins.
 
-0:31 – 0:46
-The isothermal H2PipeBench calculation returns a pressure loss of about 0.093515 megapascals. The chart shows absolute pressure at fifty-one locations. Subtract the outlet from the inlet to check the loss.
+0:09  The Hub accepts a supported request, selects one of four tools, checks the inputs and records what ran.
 
-0:46 – 0:59
-Download the JSON report. It preserves the input quantities, units, results and sample series. Comparing every point with the direct solver checks this interface for the tested configuration.
+0:18  Select the pipeline example. Length is fifty kilometres, and the inside diameter is five hundred millimetres.
 
-0:59 – 1:14
-Switch to the heatwave cooling comparison. ThermoAI runs the options under the same seed. The physics controller uses about 295.43 kilowatt-hours with zero sampled minutes outside the limits.
+0:27  The adapter also needs inlet pressure, temperature, flow and wall roughness. It converts the inputs to the units the solver expects.
 
-1:14 – 1:28
-Now ask about a motor drawing seven kilowatts for three hours. The Copilot adapter returns twenty-one kilowatt-hours and a source. The Hub uses the existing calculator.
+0:38  This example holds gas temperature constant. The pressure falls by about 93.5 kilopascals along the pipe.
 
-1:28 – 1:42
-Condition c03 takes a different path. The adapter reads a verified microscopy benchmark archive. The displayed overlap difference comes from twenty synthetic images already evaluated.
+0:48  The plotted quantity is absolute pressure at fifty-one positions. Subtract the outlet pressure from the inlet pressure to check the drop.
 
-1:42 – 1:59
-The router selects a typed adapter. Missing quantities trigger a question. The browser worker executes supported Python functions on the visitor’s device, then hands a structured result back to the interface.
+0:59  Download the report. It stores the inputs, units and pressure series in a structured text file called JSON.
 
-1:59 – 2:14
-The revised deterministic path passed all thirty repeated integration cases. The earlier local-model route passed fourteen. The measured difference informed the public routing choice.
+1:08  All fifty-one pressures agreed with a direct run of the same solver at these settings. This checks the software connection for that case.
 
-2:14 – 2:24
-These checks show that the tools connect faithfully. An industrial deployment would also need representative user requests and independent physical measurements.
+1:18  Now select the heatwave example. ThermoAI runs the cooling strategies under the same simulated weather and workload.
+
+1:27  The physics controller uses about 295.43 kilowatt-hours of cooling electricity and spends zero sampled minutes outside the limits on this run.
+
+1:39  For a motor drawing seven kilowatts of electrical power for three hours, the Hub calls the Copilot calculator.
+
+1:47  The result is twenty-one kilowatt-hours. Its source note travels with the answer so a colleague can check the rule.
+
+1:56  The microscopy request takes a different path. Condition C zero three retrieves an existing result for twenty synthetic images.
+
+2:06  The adapter checks the archive's file fingerprint before reading the overlap scores. This request runs no new image analysis.
+
+2:16  Rules route each supported question to an adapter with defined inputs. Missing required values can trigger a clarification.
+
+2:26  An adapter translates validated values into the scientific tool’s input format. The same interface can therefore handle a live solver or a saved benchmark record.
+
+2:38  A browser worker runs the supported Python calculations on the visitor's device and returns a report with units and source information.
+
+2:47  On the same thirty project-authored integration cases, the revised rules passed all thirty. The previously evaluated local model passed fourteen.
+
+2:59  Those results support the choice of rules for this public interface. New wording and new tools would need fresh tests.
+
+3:08  An engineering team could use this pattern to connect existing tools and trace each result to its inputs.
+
+3:15  The solver agreement checks the handoff. Predicting a field installation accurately would require independent measurements.

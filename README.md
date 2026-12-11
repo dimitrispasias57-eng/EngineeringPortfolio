@@ -15,7 +15,7 @@ A mechanical engineer's portfolio of scientific software, numerical simulations 
 Serve this directory over HTTPS or loopback HTTP. The distributable site is checked in, so viewing and publishing require no Python backend. From the repository root:
 
 ```sh
-python -m http.server 8795 --bind 127.0.0.1
+python verification/serve.py 8795
 ```
 
 With Playwright installed, run the browser checks from a second shell. Set the base URL to a local preview or the published site.
@@ -31,11 +31,11 @@ The test drives the visible controls, verifies downloads and compares the result
 
 ## Case studies and walkthroughs
 
-The [homepage](index.html) links to the [ThermoAI](studies/thermo.html), [Hub](studies/hub.html), [Copilot](studies/copilot.html), [H2PipeBench](studies/pipe.html) and [MicroStructAI](studies/micro.html) case studies. Each includes a walkthrough, time-coded English script, captions, architecture diagram, results chart and downloadable PDF. The homepage also hosts a 90-second overview. The [presentation review](PRESENTATION-REVIEW.md) documents the local checks and their scope.
+The [homepage](index.html) links to the [ThermoAI](studies/thermo.html), [Hub](studies/hub.html), [Copilot](studies/copilot.html), [H2PipeBench](studies/pipe.html) and [MicroStructAI](studies/micro.html) case studies. Each includes a beginner video and a technical walkthrough with English synthetic narration, a downloadable time-coded script, captions and a transcript. The case studies also include an architecture diagram, results chart and PDF. The homepage hosts a narrated portfolio overview. The [presentation review](PRESENTATION-REVIEW.md) records the scope of the original presentation checks.
 
 ### Record an optional voice track
 
-Each project also has a separate beginner video linked near the top of its case study. The five beginner videos use simple drawings, real application screens and an English synthetic voice. Their MP4s, captions and time-coded scripts are in [assets/beginner](assets/beginner). To record a replacement voice, use the matching script and the procedure below.
+The [beginner media](assets/beginner) and [technical media](assets/studies) include the matching scripts. To use your own recorded narration, follow the procedure below.
 
 Open the relevant film and its matching `assets/studies/*-script.txt`. Record the script in your own voice starting at 00:00. Start each paragraph at its printed time and finish within that interval. Export the complete recording as WAV. For example, from the website root run the following command using FFmpeg.
 

@@ -1,40 +1,112 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.250
+00:00:00.000 --> 00:00:03.625
 Can a computer trace a tiny shape?
 
-00:00:04.250 --> 00:00:11.250
-Try drawing a circle in the air with your finger. You just traced the edge of a shape.
+00:00:03.625 --> 00:00:10.000
+Draw a circle in the air with your finger.
+You just traced the edge of a shape.
 
-00:00:11.250 --> 00:00:18.500
-Scientists do something like that in pictures of tiny things, such as red blood cells.
+00:00:10.000 --> 00:00:16.194
+Scientists trace tiny shapes in pictures,
+including pictures of red blood cells,
 
-00:00:18.500 --> 00:00:27.750
-MicroStructAI is a computer helper that tries to trace an edge. Today we give it a pretend picture of a ring.
+00:00:16.194 --> 00:00:20.125
+the little cells that carry oxygen around
+your body.
 
-00:00:27.750 --> 00:00:33.625
-Imagine the picture is made from lots of little squares, like a mosaic.
+00:00:20.125 --> 00:00:24.609
+MicroStructAI helps find an edge. Today we
+give it a
 
-00:00:33.625 --> 00:00:42.125
-The helper picks the squares it thinks belong to the shape. Colour them in and you get what scientists call a mask.
+00:00:24.609 --> 00:00:29.500
+picture of a made-up ring so we can see
+how the tool works.
 
-00:00:42.125 --> 00:00:50.750
-The outside edge of the coloured patch is its outline. Now we have a line we can lay over the first picture.
+00:00:29.500 --> 00:00:34.144
+Imagine practising with pictures that
+already have outlines.
 
-00:00:50.750 --> 00:01:00.250
-This is the real app with the pretend ring. First you see the picture, then the filled shape, then one laid over the other.
+00:00:34.144 --> 00:00:39.750
+You try tracing one yourself, then compare
+your line with the example.
 
-00:01:00.250 --> 00:01:07.500
-Does the coloured edge follow the ring all the way around? Someone needs to look closely.
+00:00:39.750 --> 00:00:45.169
+One kind of program that learns from
+examples is called a neural network.
 
-00:01:07.500 --> 00:01:16.625
-Here the computer has suggested one shape. A person still has to check it before the app releases measurements.
+00:00:45.169 --> 00:00:51.375
+During practice, it uses pictures with
+reference outlines to improve its guesses.
 
-00:01:16.625 --> 00:01:26.000
-Here is a different game we use to test ways of finding shapes. We draw pretend pictures and keep the answer shapes.
+00:00:51.375 --> 00:00:56.454
+The app uses what it already learned to
+suggest a shape in a new picture.
 
-00:01:26.000 --> 00:01:35.125
-Then we lay a computer's shape over an answer shape. The more the two cover the same squares, the closer the match.
+00:00:56.454 --> 00:01:00.125
+A person still checks the suggestion.
 
-00:01:35.125 --> 00:01:44.000
-A good match on a pretend picture helps us test the software. It cannot tell us whether a person is healthy.
+00:01:00.125 --> 00:01:07.000
+Look closely at a digital picture. It is
+made of tiny squares called pixels.
+
+00:01:07.000 --> 00:01:11.334
+The helper marks the squares it thinks are
+inside the edge.
+
+00:01:11.334 --> 00:01:14.750
+That filled-in picture is called a mask.
+
+00:01:14.750 --> 00:01:20.049
+The outside of the filled area is its
+outline. If the edge is right,
+
+00:01:20.049 --> 00:01:24.875
+a researcher can count the squares inside
+to measure the area.
+
+00:01:24.875 --> 00:01:30.974
+Here is the original ring on the left. The
+middle shows the filled-in guess.
+
+00:01:30.974 --> 00:01:34.750
+On the right you can see that guess laid
+over the ring.
+
+00:01:34.750 --> 00:01:38.844
+Does the coloured edge follow the ring all
+the way around?
+
+00:01:38.844 --> 00:01:41.875
+Someone needs to look closely.
+
+00:01:41.875 --> 00:01:45.529
+Here the computer has suggested one shape.
+
+00:01:45.529 --> 00:01:50.750
+A person has to check it before the app
+lets us use its measurements.
+
+00:01:50.750 --> 00:01:57.359
+Here is a separate test. We make pretend
+pictures and keep the answer shapes.
+
+00:01:57.359 --> 00:02:02.625
+Then we try two ways of finding the shapes
+by how bright the squares are.
+
+00:02:02.625 --> 00:02:07.679
+Lay a guess over the answer shape. Count
+the squares they share,
+
+00:02:07.679 --> 00:02:11.500
+then compare that with all the squares in
+either shape.
+
+00:02:11.500 --> 00:02:15.659
+This helps a researcher see when a tool
+misses an edge.
+
+00:02:15.659 --> 00:02:20.500
+A pretend picture cannot tell us whether a
+person is healthy.

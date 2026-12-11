@@ -1,47 +1,117 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.000
-A cell outline determines which pixels contribute to area and shape.
+00:00:00.000 --> 00:00:05.414
+A researcher measuring a cell's area first
+needs a trustworthy boundary.
 
-00:00:05.000 --> 00:00:10.000
-Open the native research demo and load its built-in artificial ring.
+00:00:05.414 --> 00:00:10.625
+An error around the edge changes which
+pixels count towards the measurement.
 
-00:00:10.000 --> 00:00:12.000
-This uses a synthetic example.
+00:00:10.625 --> 00:00:14.804
+This public demonstration uses an
+artificial ring.
 
-00:00:12.000 --> 00:00:16.000
-Compare the original crop, filled mask, overlay and contour.
+00:00:14.804 --> 00:00:20.500
+It lets us inspect the software workflow
+without using a person's specimen.
 
-00:00:16.000 --> 00:00:21.000
-A mask labels pixels as belonging to the object.
+00:00:20.500 --> 00:00:25.344
+Compare the original crop, the filled mask
+and the overlay.
 
-00:00:21.000 --> 00:00:25.000
-The outline makes boundary errors easier to see.
+00:00:25.344 --> 00:00:29.625
+A mask labels the pixels that belong to
+the object.
 
-00:00:25.000 --> 00:00:29.000
-There is one available mask and zero human-approved observations.
+00:00:29.625 --> 00:00:33.644
+Look closely at the edge. A filled region
+can look
 
-00:00:29.000 --> 00:00:37.000
-The app withholds morphology until a reviewer inspects the image and records a usable decision.
+00:00:33.644 --> 00:00:38.500
+convincing even if the boundary includes
+neighbouring pixels.
 
-00:00:37.000 --> 00:00:45.000
-The native path uses a frozen neural network followed by edge refinement and quality checks.
+00:00:38.500 --> 00:00:43.549
+The demo has one proposed mask and zero
+approved observations.
 
-00:00:45.000 --> 00:00:52.000
-A separate benchmark generates synthetic masks and compares global and local thresholding.
+00:00:43.549 --> 00:00:49.375
+The app withholds shape measurements until
+a reviewer records a usable decision.
 
-00:00:52.000 --> 00:00:54.000
-Across 480 synthetic images,
+00:00:49.375 --> 00:00:54.794
+The released model expects a centred, 96
+by 96 pixel,
 
-00:00:54.000 --> 00:01:02.000
-mean intersection-over-union was about 0.582 for global Otsu and 0.643 for local Gaussian.
+00:00:54.794 --> 00:01:00.398
+eight-bit grayscale differential phase
+contrast crop of one red blood cell. Its
 
-00:01:02.000 --> 00:01:06.000
-The better method depended on the image condition.
+00:01:00.398 --> 00:01:05.875
+trained U-Net estimates the probability
+that each pixel belongs to the cell.
 
-00:01:06.000 --> 00:01:12.000
-These results help an imaging team ask how illumination and noise affect overlap.
+00:01:05.875 --> 00:01:10.769
+A threshold of one half turns that map
+into a candidate region.
 
-00:01:12.000 --> 00:01:18.000
-One artificial ring cannot establish clinical accuracy or recover mechanical properties from a single image.
+00:01:10.769 --> 00:01:16.375
+Component selection and edge refinement
+give the reviewer an outline to inspect.
 
+00:01:16.375 --> 00:01:20.514
+A separate benchmark compares two
+brightness-based rules on synthetic
+
+00:01:20.514 --> 00:01:27.375
+images with known masks. Those results do
+not score or train the U-Net.
+
+00:01:27.375 --> 00:01:31.659
+The score is intersection over union:
+shared pixels divided
+
+00:01:31.659 --> 00:01:37.375
+by all pixels in either mask. One means
+perfect overlap.
+
+00:01:37.375 --> 00:01:42.134
+Global Otsu chooses one brightness cutoff
+across the image.
+
+00:01:42.134 --> 00:01:44.694
+The local Gaussian method changes the
+cutoff
+
+00:01:44.694 --> 00:01:48.375
+using a weighted neighbourhood around each
+pixel.
+
+00:01:48.375 --> 00:01:54.489
+Across 480 synthetic images, average
+overlap was 0.582
+
+00:01:54.489 --> 00:02:00.198
+for global Otsu and 0.643 for local
+Gaussian thresholding.
+
+00:02:00.198 --> 00:02:04.125
+The ranking changed with the image
+conditions.
+
+00:02:04.125 --> 00:02:08.489
+An imaging team could use this test to
+investigate sensitivity to uneven
+
+00:02:08.489 --> 00:02:14.125
+lighting and noise, and the native
+interface to review proposed boundaries.
+
+00:02:14.125 --> 00:02:18.269
+A score on synthetic shapes cannot
+establish clinical accuracy
+
+00:02:18.269 --> 00:02:23.125
+or reveal the mechanical properties of a
+cell from one image.
