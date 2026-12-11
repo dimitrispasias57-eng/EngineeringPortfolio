@@ -54,7 +54,7 @@ files.pop("thermoai/api.py")
 add_tree(args.hub / "hub", "hub/", ["*.py", "adapters/*.py", "data/*"])
 for name in ["app", "pipe_worker"]:
     files.pop("hub/" + name + ".py")
-add_tree(args.copilot, "", ["copilot.py", "notes/*.md"])
+add_tree(args.copilot, "", ["copilot.py", "energy.py", "notes/*.md"])
 pipe = args.pipe / "vendor/h2pipebench"
 add_tree(pipe / "src/h2pipebench", "h2pipebench/", ["*.py", "_core/*.py"])
 for name, path in sources.items():

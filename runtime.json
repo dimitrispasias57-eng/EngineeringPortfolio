@@ -1,9 +1,9 @@
 {
   "commits": {
     "thermo": "4cf97fc1c73ddc340d29dcdd147768219daf1c7c",
-    "copilot": "1facc47bb77143f4d6233359fb9cd5602ce69e21",
+    "copilot": "09d3ad6a6dbb0388c93dd39651691ff1fac9267b",
     "hub": "efc9e01f0d0b85688fcd8c9e844855a346044c16",
     "pipe": "b95e52530df0f3d00df43bb0e134027cfa3948bf"
   },
-  "sha256": "a1271b5c89d6b45c2598706cc186d8372c6b252798382db30889c07cbe3be16e"
+  "sha256": "fca65c64766e9f22383c85846061c711ab3d4d2f94a693e4965df9cfca966564"
 }

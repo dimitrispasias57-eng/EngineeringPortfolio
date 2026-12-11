@@ -57,6 +57,10 @@ with sync_playwright() as pw:
     page.get_by_role("link", name="Try Engineering AI Copilot").click()
     page.wait_for_load_state("load")
     assert "0.3 kWh" in ask(page, 0)
+    assert "2.55 kWh" in ask(page, question="The submeter read a steady 850 W for 3 hours. What did that consume in kWh?")
+    assert "More information needed" in ask(page, question="A 2.4 kW pump ran for half an hour. Estimate the electrical energy.")
+    assert "0 kWh" in ask(page, question="How much energy did a 9 kW motor use in 0 minutes?")
+
     assert (
         "COP" in ask(page, 1)
         and "More information needed" in page.locator("#out").inner_text()
