@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.625 --> 00:00:04.078
+The Copilot accepts a question through its interactive API. This recording uses the local model engine.
+
+00:00:04.078 --> 00:00:07.609
+Heat removed and operating time are known. The assistant asks for the missing cooling efficiency.
+
+00:00:07.609 --> 00:00:11.719
+Supplying a coefficient of performance of three makes the calculation possible.
+
+00:00:11.719 --> 00:00:15.922
+Python calculates 20 kWh of electricity. The API response cites both engineering notes.

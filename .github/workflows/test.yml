@@ -1,0 +1,23 @@
+name: Verify public portfolio
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          version: "0.13.13"
+      - run: uv venv --python 3.12
+      - run: uv pip install playwright==1.65.3
+      - run: .venv/bin/python -m playwright install --with-deps chromium
+      - name: Run numerical and visitor checks
+        run: |
+          .venv/bin/python -m http.server 8795 --bind 127.0.0.1 &
+          trap 'kill $!' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 --fail http://127.0.0.1:8795/ >/dev/null
+          .venv/bin/python verification/browser.py http://127.0.0.1:8795/
+

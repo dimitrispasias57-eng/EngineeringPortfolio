@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>User guide | ThermoAI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="guide">
+      <header><span>ThermoAI / User guide</span><a href="./">← Dashboard</a></header>
+      <article><h1>A first run with ThermoAI</h1>
+<p>Imagine your laptop getting warm when you play a game. Now imagine a room full of busy computers. ThermoAI lets you play out a day in a pretend version of that room. You can try different ways of cooling it and see how much electricity each one uses.</p>
+<p><strong>Where does the AI help?</strong> The computer program has practiced on pretend days. It makes a temperature guess using heat rules, then uses what it learned from past mistakes to improve the guess. The cooling controller tries several settings in the pretend room before choosing one. You can replay the same day to see what happens if the cooler loses power.</p>
+<p><strong>How did we check it?</strong> Think of heat as blocks. If the computers make ten blocks and the cooler carries away seven, three should stay inside when no heat crosses the walls. We check that the heat adds up. We also give the same room to a second calculator and compare temperatures. Finally, we ask the AI to guess <strong>before</strong> showing it what happened. It guessed well on healthy pretend days and sometimes missed by many degrees when cooling failed. Checking a real room would take real thermometer and electricity readings.</p>
+<h2>Try the same day twice</h2>
+<ol>
+<li>Choose <strong>Normal operation</strong>, <strong>Hybrid predictive</strong>, seed <strong>57</strong>, workload multiplier <strong>1.0</strong> and outdoor temperature offset <strong>0 °C</strong>. Select <strong>Run simulation</strong>. The seed identifies a repeatable day. Keep it fixed to compare strategies under the same underlying workload and weather schedule.</li>
+<li>Move the replay slider to <strong>06:00</strong>. The room sensor reads <strong>24.77 °C</strong>. The system is removing <strong>123.3 kW</strong> of heat and drawing <strong>32.7 kW</strong> of electricity to do so. The cooling electricity total since the start is <strong>127.6 kWh</strong>. At a constant 32.7 kW, another five minutes would use about <strong>2.73 kWh</strong> (32.7 × 5 ÷ 60).</li>
+<li>Open <strong>Strategy comparison</strong>. It compares all three controllers over the full 12 hours, even while the replay is at 06:00. In this example all three record <strong>0 minutes</strong> outside the limits. The physics controller uses <strong>299.8 kWh</strong>, the hybrid <strong>301.7 kWh</strong>, and the rule-based controller <strong>315.6 kWh</strong>.</li>
+<li>Change only the scenario to <strong>Cooling failure</strong> and rerun. The physics controller uses the least cooling electricity, <strong>302.1 kWh</strong>, but spends <strong>360 minutes</strong> outside the limits. The rule-based controller uses <strong>313.9 kWh</strong> and spends <strong>340 minutes</strong> outside. None keeps the facility within bounds throughout this failure. Read violation time before choosing a controller on energy use.</li>
+</ol>
+<h2>What goes into a run</h2>
+<p>The simulator advances in five-minute steps. IT equipment consumes electricity and releases heat. Heat flows from the server equipment into the room, the room exchanges heat with the outdoors, and the cooling plant removes heat from the room. ThermoAI tracks the heat stored in both the servers and the room, so their temperatures can change at different rates. The cooling plant also consumes electricity to run its compressor and fans.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Workload multiplier</td>
+<td>How hard the servers work. At 1.20 they draw 20% more IT power than at 1.00 under the same schedule.</td>
+</tr>
+<tr>
+<td>Outdoor offset</td>
+<td>A shift applied to the outdoor temperature schedule. An offset of +5 °C makes the day five degrees warmer.</td>
+</tr>
+<tr>
+<td>Normal operation</td>
+<td>Equipment is healthy. Simulated sensor noise and occasional missing samples still occur.</td>
+</tr>
+<tr>
+<td>Cooling degradation / Cooling failure</td>
+<td>Cooling capacity falls by 29% / 90% during the middle third of the episode. On a 12-hour run that is 04:00–08:00.</td>
+</tr>
+<tr>
+<td>Heat surge</td>
+<td>An extra 46 kW of heat enters during the event. The normal IT workload reading does not show this extra source.</td>
+</tr>
+<tr>
+<td>Sensor bias</td>
+<td>The room sensor reads 3.2 °C too high during the event. A jump in a reading can therefore have a different cause from an actual jump in temperature.</td>
+</tr>
+<tr>
+<td>Heatwave</td>
+<td>Outdoor temperature rises by 13 °C during the event.</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>controller</strong> chooses how much cooling to request. <strong>Rule-based</strong> adjusts cooling around a 22 °C room target. <strong>Physics predictive</strong> looks 30 minutes ahead with simplified heat equations and compares possible cooling commands. <strong>Hybrid predictive</strong> adds a correction learned from simulated data and allows for forecast uncertainty. Both predictive controllers consider electricity and how close the room will finish to 25 °C. Equipment capacity and limits on how quickly it can change output affect how much cooling it delivers.</p>
+<h2>How to read the overview</h2>
+<table>
+<thead>
+<tr>
+<th>On screen</th>
+<th>How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Room sensor / Server sensor / Outdoor air</td>
+<td>The first two are measured temperatures of the simulated room and bulk server equipment. Outdoor air is the surrounding temperature. The project uses an 18–27 °C room range and a 50 °C upper limit for the server. These limits are assumptions for this exercise.</td>
+</tr>
+<tr>
+<td>Heat removed now · kWₜₕ</td>
+<td>Heat the equipment is actually removing at this moment. The subscript “th” means thermal. Actual removal can fall below the controller’s request during a failure.</td>
+</tr>
+<tr>
+<td>IT power / Cooling power now · kW</td>
+<td>Two separate electricity draws at the replay time, one for computing and one for cooling.</td>
+</tr>
+<tr>
+<td>Cooling energy so far · kWh</td>
+<td>Cooling energy accumulated from the start to the replay time. Power in kW multiplied by hours gives energy in kWh. The small lines on the cards show recent trends.</td>
+</tr>
+<tr>
+<td>PUE proxy</td>
+<td>(IT energy + cooling electricity) ÷ IT energy so far. A value of 1.232 means cooling used 0.232 kWh for each 1 kWh used by IT. A measured whole-site PUE would include other facility loads.</td>
+</tr>
+<tr>
+<td>Sensor sample complete / Missing channel</td>
+<td>A complete sample has fresh readings for all sensor channels. When a channel is missing, its previous reading is carried forward.</td>
+</tr>
+<tr>
+<td>Fallback command</td>
+<td>The controller used a backup action for that step. Missing data, an alarm, or the absence of an acceptable predicted action can trigger it.</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the temperature forecast</h2>
+<p>The solid line shows recent room sensor readings. The vertical marker is the replay time. The dashed line asks what would happen over the next 30 minutes <strong>if the current cooling command stayed fixed</strong> and the scheduled workload and weather occurred. During replay the controller gets to choose a new command every five minutes, so the subsequent solid line can take a different path.</p>
+<p>The horizontal line marks the <strong>27 °C upper room limit</strong>. The shaded band shows the <strong>expected range with healthy equipment</strong>, calibrated with a target of 90% coverage. Coverage means the fraction of checked readings that landed inside the band. During a failure the band can miss badly. A warning above the chart names the active simulated event. A sensor alarm means the detector saw an unusual reading. <strong>Nominal room-holding load</strong> estimates how much heat a healthy system would need to remove to hold the predicted room temperature steady at the indicated future time.</p>
+<p>The <strong>forecast model</strong> menu changes the prediction drawn on the chart. To change the decisions that produced the episode, choose a <strong>controller</strong> and rerun.</p>
+<table>
+<thead>
+<tr>
+<th>Forecast model</th>
+<th>What it assumes or learns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Persistence</td>
+<td>Carries the current temperatures forward. A simple baseline for judging the other forecasts.</td>
+</tr>
+<tr>
+<td>Physics only</td>
+<td>Predicts temperature changes using simplified heat balances.</td>
+</tr>
+<tr>
+<td>Ridge</td>
+<td>Learns a linear relationship between inputs and temperature changes from simulated examples.</td>
+</tr>
+<tr>
+<td>Neural network</td>
+<td>Learns a nonlinear relationship from simulated examples.</td>
+</tr>
+<tr>
+<td>Hybrid forecast</td>
+<td>Starts with the physics prediction and learns a correction for its recurring errors.</td>
+</tr>
+<tr>
+<td>Feature-matched ridge (performance table)</td>
+<td>A comparison model that learns directly from the same engineered inputs used by the hybrid.</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the comparison and alarms</h2>
+<p><strong>Strategy comparison</strong> covers the whole episode. <em>Time outside limits</em> counts five-minute intervals when either simulated temperature ends outside its allowed limits. <em>Cooling energy used</em> totals the cooling system’s electricity, and <em>delivered cooling</em> in kWhₜₕ totals the heat carried away. <em>Fallback steps</em> counts decisions that used the backup action. A lower electricity total is meaningful alongside the temperatures a strategy maintained.</p>
+<p><strong>Forecast performance</strong> shows results from a separate evaluation on simulated days held out of training. Changing the replay seed leaves this table fixed. <em>Room MAE</em> is the average size of a room temperature error in degrees, ignoring its direction. <em>Server RMSE</em> gives extra weight to large server temperature misses. <em>Hot / high-load MAE</em> repeats the room error check under warmer, busier conditions. Smaller errors are better. For <em>room coverage</em>, compare the observed percentage with the band’s 90% target.</p>
+<p><strong>Alarm history</strong> shows the eight most recent alerts through the selected replay time. A prediction error, sometimes called a <em>residual</em>, is the gap between a reading and its predicted value. A large or persistent gap can trigger an alert. Read each alert as a symptom. Several different simulated faults can produce a hot room.</p>
+<h2>How the calculations are checked</h2>
+<ul>
+<li><strong>Heat conservation.</strong> If the servers release 100 kW, cooling removes 90 kW, and outdoor heat exchange is negligible, 10 kW remains. In five minutes that adds 0.83 kWh of heat to the room and servers together. An automated test checks the change in stored heat against the net heat entering in a step, including outdoor exchange. <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/tests/test_physics.py">Physics tests</a></li>
+<li><strong>Independent temperature calculation.</strong> A test writes out the same heat equations separately and solves them with SciPy. In its ten-minute example, halving the integration step reduced the combined temperature error by more than a factor of 3.8. For the same example, using the dashboard’s five-minute step gives a final room temperature of 24.34 °C versus 24.44 °C with the reference solver, and a server temperature of 37.73 °C versus 37.51 °C. These differences describe one case. <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/tests/test_physics.py">Solver comparison and inputs</a></li>
+<li><strong>Electricity arithmetic.</strong> A separate audit adds up five-minute power readings and recalculates cooling energy and the PUE proxy from the API output across six scenarios and three controllers. <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/docs/audit.md">Audit results</a> · <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/experiments/audit_api.py">Audit calculation</a></li>
+<li><strong>Forecast accuracy.</strong> The 30-minute hybrid forecast averaged <strong>0.048 °C</strong> of room error in 112 healthy simulated windows. During active severe cooling failure it averaged <strong>18.406 °C</strong>. The healthy-calibrated band contained <strong>109 of 112</strong> healthy room outcomes and <strong>0 of 112</strong> failure outcomes. These results test predictions against the simulator. Establishing accuracy for an actual facility would require measured workload, temperatures, cooling output and electrical use, including a separate period for testing after calibration. <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/docs/technical-report.md">Technical report</a> · <a href="https://github.com/dimitrispasias57-eng/ThermoAI/blob/v1.0.2/benchmarks/dashboard_forecast.json">Forecast benchmark</a></li>
+</ul>
+</article>
+      <footer><a href="./">Return to dashboard</a></footer>
+    </main>
+  </body>
+</html>

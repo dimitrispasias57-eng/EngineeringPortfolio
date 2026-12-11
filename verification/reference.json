@@ -1,0 +1,491 @@
+{
+  "settings": {
+    "seed": 122,
+    "scenario": "degradation",
+    "load": 1.05,
+    "ambient_offset": 1
+  },
+  "strategies": {
+    "rule": {
+      "it_kwh": 1263.4642866329773,
+      "cooling_kwh": 397.66619841855606,
+      "delivered_kwh_th": 1311.2212251258504,
+      "peak_kw_th": 179.66122021313484,
+      "pue_proxy": 1.31474272967248,
+      "room_peak_c": 27.21242471194103,
+      "server_peak_c": 41.64355719932922,
+      "violation_minutes": 40,
+      "degree_minutes": 5.935355873531396,
+      "terminal_storage_change_kwh": -2.3984864335544964,
+      "fallback_steps": 0
+    },
+    "physics": {
+      "it_kwh": 1263.4642866329773,
+      "cooling_kwh": 381.8154027430187,
+      "delivered_kwh_th": 1256.235016750681,
+      "peak_kw_th": 179.66122021313484,
+      "pue_proxy": 1.302197226136501,
+      "room_peak_c": 29.330400088051995,
+      "server_peak_c": 44.52821404095119,
+      "violation_minutes": 250,
+      "degree_minutes": 400.2716223425437,
+      "terminal_storage_change_kwh": 11.997238260963613,
+      "fallback_steps": 29
+    },
+    "hybrid": {
+      "it_kwh": 1263.4642866329773,
+      "cooling_kwh": 388.9986165061765,
+      "delivered_kwh_th": 1274.476246483246,
+      "peak_kw_th": 179.66122021313484,
+      "pue_proxy": 1.3078825579968105,
+      "room_peak_c": 27.641279593077236,
+      "server_peak_c": 42.67077268760496,
+      "violation_minutes": 105,
+      "degree_minutes": 34.24266002312127,
+      "terminal_storage_change_kwh": 11.198193692806655,
+      "fallback_steps": 62
+    }
+  },
+  "alerts": [
+    {
+      "minute": 245,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 250,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 255,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 260,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 265,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 270,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 275,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 280,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 285,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 290,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 295,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 300,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 305,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 310,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 315,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 320,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 325,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 330,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 335,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 340,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 345,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 350,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 355,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 360,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 365,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 370,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 375,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 380,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 385,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 390,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 395,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 400,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 405,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 410,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 415,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 420,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 425,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 430,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 435,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 440,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 445,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 450,
+      "reason": "room prediction residual"
+    },
+    {
+      "minute": 455,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 460,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 465,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 470,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 475,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 480,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 485,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 490,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 495,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 500,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 505,
+      "reason": "persistent room drift"
+    },
+    {
+      "minute": 510,
+      "reason": "persistent room drift"
+    }
+  ],
+  "sample": {
+    "minute": 360,
+    "room_c": 26.971900478474435,
+    "server_c": 40.87707713915926,
+    "ambient_c": 27.792533824707174,
+    "it_kw": 117.40181741204752,
+    "command_kw": 184.72488372555387,
+    "cooling_kw": 128.95714437449053,
+    "electric_kw": 43.21171890897577,
+    "missing": [
+      false,
+      false
+    ],
+    "fallback": true,
+    "alert": true,
+    "event_active": true
+  },
+  "pipeline_question": "Hydrogen pipeline 25 km, 400 mm, 7 MPa absolute, 300 K, 3 kg/s, 18 um.",
+  "profile": [
+    [
+      0.0,
+      7.0
+    ],
+    [
+      0.5,
+      6.9991818466476685
+    ],
+    [
+      1.0,
+      6.998363601657052
+    ],
+    [
+      1.5,
+      6.997545264996425
+    ],
+    [
+      2.0,
+      6.996726836634047
+    ],
+    [
+      2.5,
+      6.995908316538156
+    ],
+    [
+      3.0,
+      6.995089704676974
+    ],
+    [
+      3.5,
+      6.994271001018701
+    ],
+    [
+      4.0,
+      6.993452205531524
+    ],
+    [
+      4.5,
+      6.992633318183606
+    ],
+    [
+      5.0,
+      6.9918143389430965
+    ],
+    [
+      5.5,
+      6.990995267778124
+    ],
+    [
+      6.0,
+      6.990176104656797
+    ],
+    [
+      6.5,
+      6.989356849547209
+    ],
+    [
+      7.0,
+      6.988537502417435
+    ],
+    [
+      7.5,
+      6.987718063235529
+    ],
+    [
+      8.0,
+      6.986898531969527
+    ],
+    [
+      8.5,
+      6.986078908587447
+    ],
+    [
+      9.0,
+      6.98525919305729
+    ],
+    [
+      9.5,
+      6.984439385347037
+    ],
+    [
+      10.0,
+      6.983619485424649
+    ],
+    [
+      10.5,
+      6.982799493258073
+    ],
+    [
+      11.0,
+      6.981979408815232
+    ],
+    [
+      11.5,
+      6.981159232064034
+    ],
+    [
+      12.0,
+      6.9803389629723664
+    ],
+    [
+      12.5,
+      6.9795186015081
+    ],
+    [
+      13.0,
+      6.9786981476390855
+    ],
+    [
+      13.5,
+      6.977877601333154
+    ],
+    [
+      14.0,
+      6.977056962558122
+    ],
+    [
+      14.5,
+      6.976236231281784
+    ],
+    [
+      15.0,
+      6.975415407471915
+    ],
+    [
+      15.5,
+      6.974594491096273
+    ],
+    [
+      16.0,
+      6.973773482122597
+    ],
+    [
+      16.5,
+      6.972952380518608
+    ],
+    [
+      17.0,
+      6.972131186252008
+    ],
+    [
+      17.5,
+      6.9713098992904765
+    ],
+    [
+      18.0,
+      6.970488519601682
+    ],
+    [
+      18.5,
+      6.969667047153267
+    ],
+    [
+      19.0,
+      6.968845481912858
+    ],
+    [
+      19.5,
+      6.968023823848064
+    ],
+    [
+      20.0,
+      6.967202072926473
+    ],
+    [
+      20.5,
+      6.9663802291156545
+    ],
+    [
+      21.0,
+      6.965558292383158
+    ],
+    [
+      21.5,
+      6.96473626269652
+    ],
+    [
+      22.0,
+      6.963914140023249
+    ],
+    [
+      22.5,
+      6.963091924330842
+    ],
+    [
+      23.0,
+      6.962269615586774
+    ],
+    [
+      23.5,
+      6.9614472137585
+    ],
+    [
+      24.0,
+      6.960624718813459
+    ],
+    [
+      24.5,
+      6.959802130719068
+    ],
+    [
+      25.0,
+      6.958979449442729
+    ]
+  ]
+}
