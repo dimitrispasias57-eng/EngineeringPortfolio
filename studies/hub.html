@@ -1,5 +1,342 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Engineering AI Hub case study · Dimitris Pasias</title><meta name="description" content="Route a supported request to an existing scientific tool and download the inputs, units and results together."><link rel="canonical" href="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/studies/hub.html"><meta property="og:type" content="website"><meta property="og:title" content="Engineering AI Hub case study"><meta property="og:description" content="Route a supported request to an existing scientific tool and download the inputs, units and results together."><meta property="og:image" content="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/assets/studies/hub.jpg"><meta property="og:url" content="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/studies/hub.html"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:,"><link rel="stylesheet" href="../portfolio.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><span>DP</span>Dimitris Pasias</a><nav aria-label="Portfolio"><a href="../index.html#projects">Projects</a><a href="../index.html#about">Background</a><a href="../assets/dimitris-pasias-cv.pdf">CV</a><a href="../index.html#contact">Contact</a></nav></div></header><main id="main"><div class="casehead"><div class="wrap"><a class="crumb" href="../index.html#projects">All projects</a><h1>Engineering AI Hub</h1><p class="lede">Route a supported request to an existing scientific tool and download the inputs, units and results together.</p><div class="actions"><a href="../hub.html" class="button">Open live demo</a><a href="#walkthrough" class="">Watch walkthrough · 2:24</a><a href="../assets/studies/hub.pdf" class="">Download case study (PDF)</a><a href="https://github.com/dimitrispasias57-eng/EngineeringAIHub" class="">Source code</a></div></div></div><nav class="jump" aria-label="Case study contents"><div class="wrap"><a href="#problem">Engineering problem</a><a href="#walkthrough">Demonstration</a><a href="#architecture">Architecture</a><a href="#evidence">Results and limits</a></div></nav>
- <section id="problem" class="wrap section caselead"><div><p class="eyebrow">Tool orchestration</p><h2>One request, four engineering tools</h2><p>A correct solver can still receive the wrong quantity when a user moves between interfaces. The workbench makes the selected tool and the converted inputs inspectable.</p><h3>Who could use it?</h3><p>Engineering consultancies, labs and industrial software teams could reuse the adapter approach to integrate validated tools into technical workflows.</p></div><figure><img class="screen" src="../assets/studies/hub.jpg" alt="Engineering AI Hub public application displaying the recorded example" loading="lazy"><figcaption>51 / 51 · pipeline pressures matched the native solver.</figcaption></figure></section>
- <div class="soft"><section id="walkthrough" class="wrap section"><p class="eyebrow">Run the example</p><h2>Walkthrough</h2><div class="media-grid"><video class="video" controls playsinline preload="none" poster="../assets/studies/hub.jpg" aria-label="hub detailed walkthrough"><source src="../assets/studies/hub.mp4" type="video/mp4"><track kind="captions" src="../assets/studies/hub.vtt" srclang="en" label="English"></video><div><h3>Try the same inputs</h3><p>Select Pipeline pressure profile and run the 50 km example. Inspect the pressure series, then download the JSON. Try Cooling under a heatwave, Cited energy calculation and Microscopy benchmark from the example selector.</p><a href="../hub.html" class="button">Launch Engineering AI Hub</a><p class="sub">Caption-narrated · 2:24 · English</p></div></div><details><summary>Read the transcript and narration script</summary><ol class="transcript"><li><span class="ts">0:00</span> An engineer may have a good solver and still send it the wrong inputs. This workbench gives four tools one front door and keeps a record of what ran.</li><li><span class="ts">0:14</span> Choose the pipeline example. The request supplies a fifty-kilometre pipe, a five-hundred-millimetre bore, absolute inlet pressure, temperature, flow and roughness. The Hub validates the operating point before execution.</li><li><span class="ts">0:31</span> The isothermal H2PipeBench calculation returns a pressure loss of about 0.093515 megapascals. The chart shows absolute pressure at fifty-one locations. Subtract the outlet from the inlet to check the loss.</li><li><span class="ts">0:46</span> Download the JSON report. It preserves the input quantities, units, results and sample series. Comparing every point with the direct solver checks this interface for the tested configuration.</li><li><span class="ts">0:59</span> Switch to the heatwave cooling comparison. ThermoAI runs the options under the same seed. The physics controller uses about 295.43 kilowatt-hours with zero sampled minutes outside the limits.</li><li><span class="ts">1:14</span> Now ask about a motor drawing seven kilowatts for three hours. The Copilot adapter returns twenty-one kilowatt-hours and a source. The Hub uses the existing calculator.</li><li><span class="ts">1:28</span> Condition c03 takes a different path. The adapter reads a verified microscopy benchmark archive. The displayed overlap difference comes from twenty synthetic images already evaluated.</li><li><span class="ts">1:42</span> The router selects a typed adapter. Missing quantities trigger a question. The browser worker executes supported Python functions on the visitor’s device, then hands a structured result back to the interface.</li><li><span class="ts">1:59</span> The revised deterministic path passed all thirty repeated integration cases. The earlier local-model route passed fourteen. The measured difference informed the public routing choice.</li><li><span class="ts">2:14</span> These checks show that the tools connect faithfully. An industrial deployment would also need representative user requests and independent physical measurements.</li></ol><a href="../assets/studies/hub-script.txt" class="">Download English script</a></details></section></div>
- <section id="architecture" class="wrap section"><p class="eyebrow">Technical implementation</p><h2>How it works</h2><p class="summary">Deterministic rules detect the task or honour an explicit tool choice. The registry defines the required fields, bounds and units. Missing fields prompt a clarification. Native adapters call the scientific services. The browser runs the packaged Python functions in a WebAssembly worker.</p><figure class="diagram"><img src="../assets/studies/hub-architecture.svg" loading="lazy" alt="Request — Free text or explicit tool / Router &amp; schema — Select, validate or clarify / Pipeline / cooling — H2PipeBench / ThermoAI / Energy / microscopy — Copilot / archive lookup / Typed result — Units, samples and source / Report — Browser plot and JSON"><figcaption><a href="../assets/studies/hub-architecture.svg" class="">Open full-size architecture diagram</a></figcaption></figure><details><summary>Algorithms and mathematical methods</summary><p>H2PipeBench solves the pressure trajectory, ThermoAI compares controllers and Copilot checks energy requests. The microscopy adapter verifies the public archive checksum and reads a benchmark row. A separate native local-model router was evaluated on the same supported actions.</p></details><details><summary>Technology and source</summary><p>Python · Pydantic · FastAPI · Pyodide</p><a href="https://github.com/dimitrispasias57-eng/EngineeringAIHub" class="">Inspect the implementation</a></details></section>
- <section id="evidence" class="wrap section"><div class="pair"><div><p class="eyebrow">Verification</p><h2>What the results show</h2><p>Updated rules passed 30/30 on a repeated integration set. The earlier local-model route passed 14/30. The adapter checks matched 51 native pressures, 12 controller metrics and three microscopy archive values. All four downloaded reports matched their native responses in the integration audit.</p></div><figure><img class="chart" src="../assets/studies/hub-chart.svg" loading="lazy" alt="Correct tool and outcome. Previous local model 14 / 30, Updated public rules 30 / 30"><figcaption><a href="https://github.com/dimitrispasias57-eng/EngineeringAIHub/blob/main/evaluations/career_results.json" class="">Read the underlying evidence</a></figcaption></figure></div><div class="prose"><h3>Limits of the evidence</h3><p>The routing sample covers four known tasks. Solver agreement tests faithful integration. Accuracy on a field installation needs independent measurements. The microscopy adapter only reads existing results.</p></div><details><summary>Contribution and AI assistance</summary><p>I directed this independent portfolio project and present the assumptions, comparisons and reproducible checks. Development, test construction and documentation used extensive AI coding assistance. The evidence below can be inspected independently.</p></details><details><summary>Possible next study</summary><p>Test independently phrased requests from prospective users and extend the tool registry when a new numerical service has a documented contract.</p></details></section><section class="wrap preview"><details><summary>Original short preview · desktop recording</summary><video controls playsinline preload="none" poster="../assets/hub.png"><source src="../assets/hub.mp4" type="video/mp4"><track kind="captions" src="../assets/hub.vtt" srclang="en" label="English" default></video></details></section><section class="wrap section"><h2>Explore the portfolio</h2><div class="files"><a href="thermo.html" class="">ThermoAI</a><a href="copilot.html" class="">Engineering AI Copilot</a><a href="pipe.html" class="">H2PipeBench</a><a href="micro.html" class="">MicroStructAI</a></div></section></main><footer class="foot"><div class="wrap files"><a href="../index.html">Dimitris Pasias, PhD</a><a href="https://github.com/dimitrispasias57-eng/EngineeringPortfolio">Website source</a><a href="https://github.com/dimitrispasias57-eng/EngineeringPortfolio/blob/main/AUDIT.md">Verification record</a><a href="mailto:pasias18@hotmail.com">Email</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Engineering AI Hub case study · Dimitris Pasias</title>
+    <meta
+      name="description"
+      content="Route a supported request to an existing scientific tool and download the inputs, units and results together."
+    />
+    <link
+      rel="canonical"
+      href="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/studies/hub.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Engineering AI Hub case study" />
+    <meta
+      property="og:description"
+      content="Route a supported request to an existing scientific tool and download the inputs, units and results together."
+    />
+    <meta
+      property="og:image"
+      content="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/assets/studies/hub.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://dimitrispasias57-eng.github.io/EngineeringPortfolio/studies/hub.html"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../portfolio.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="../index.html"><span>DP</span>Dimitris Pasias</a>
+        <nav aria-label="Portfolio">
+          <a href="../index.html#projects">Projects</a
+          ><a href="../index.html#about">Background</a
+          ><a href="../assets/dimitris-pasias-cv.pdf">CV</a
+          ><a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="casehead">
+        <div class="wrap">
+          <a class="crumb" href="../index.html#projects">All projects</a>
+          <h1>Engineering AI Hub</h1>
+          <p class="lede">
+            Route a supported request to an existing scientific tool and
+            download the inputs, units and results together.
+          </p>
+          <div class="actions">
+            <a href="../hub.html" class="button">Open live demo</a
+            ><a href="#walkthrough" class="">Watch walkthrough · 2:24</a
+            ><a href="../assets/studies/hub.pdf" class=""
+              >Download case study (PDF)</a
+            ><a
+              href="https://github.com/dimitrispasias57-eng/EngineeringAIHub"
+              class=""
+              >Source code</a
+            >
+          </div>
+        </div>
+      </div>
+      <nav class="jump" aria-label="Case study contents">
+        <div class="wrap">
+          <a href="#problem">Engineering problem</a
+          ><a href="#walkthrough">Demonstration</a
+          ><a href="#architecture">Architecture</a
+          ><a href="#evidence">Results and limits</a>
+        </div>
+      </nav>
+      <section id="problem" class="wrap section caselead">
+        <div>
+          <p class="eyebrow">Tool orchestration</p>
+          <h2>One request, four engineering tools</h2>
+          <p>
+            A correct solver can still receive the wrong quantity when a user
+            moves between interfaces. The workbench makes the selected tool and
+            the converted inputs inspectable.
+          </p>
+          <h3>Who could use it?</h3>
+          <p>
+            Engineering consultancies, labs and industrial software teams could
+            reuse the adapter approach to integrate validated tools into
+            technical workflows.
+          </p>
+        </div>
+        <figure>
+          <img
+            class="screen"
+            src="../assets/studies/hub.jpg"
+            alt="Engineering AI Hub public application displaying the recorded example"
+            loading="lazy"
+          />
+          <figcaption>
+            51 / 51 · pipeline pressures matched the native solver.
+          </figcaption>
+        </figure>
+      </section>
+      <div class="soft">
+        <section id="walkthrough" class="wrap section">
+          <p class="eyebrow">Run the example</p>
+          <h2>Walkthrough</h2>
+          <div class="media-grid">
+            <video
+              class="video"
+              controls
+              playsinline
+              preload="none"
+              poster="../assets/studies/hub.jpg"
+              aria-label="hub detailed walkthrough"
+            >
+              <source src="../assets/studies/hub.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="../assets/studies/hub.vtt"
+                srclang="en"
+                label="English"
+              />
+            </video>
+            <div>
+              <h3>Try the same inputs</h3>
+              <p>
+                Select Pipeline pressure profile and run the 50 km example.
+                Inspect the pressure series, then download the JSON. Try Cooling
+                under a heatwave, Cited energy calculation and Microscopy
+                benchmark from the example selector.
+              </p>
+              <a href="../hub.html" class="button">Launch Engineering AI Hub</a>
+              <p class="sub">Caption-narrated · 2:24 · English</p>
+            </div>
+          </div>
+          <details>
+            <summary>Read the transcript and narration script</summary>
+            <ol class="transcript">
+              <li>
+                <span class="ts">0:00</span> An engineer may have a good solver
+                and still send it the wrong inputs. This workbench gives four
+                tools one front door and keeps a record of what ran.
+              </li>
+              <li>
+                <span class="ts">0:14</span> Choose the pipeline example. The
+                request supplies a fifty-kilometre pipe, a
+                five-hundred-millimetre bore, absolute inlet pressure,
+                temperature, flow and roughness. The Hub validates the operating
+                point before execution.
+              </li>
+              <li>
+                <span class="ts">0:31</span> The isothermal H2PipeBench
+                calculation returns a pressure loss of about 0.093515
+                megapascals. The chart shows absolute pressure at fifty-one
+                locations. Subtract the outlet from the inlet to check the loss.
+              </li>
+              <li>
+                <span class="ts">0:46</span> Download the JSON report. It
+                preserves the input quantities, units, results and sample
+                series. Comparing every point with the direct solver checks this
+                interface for the tested configuration.
+              </li>
+              <li>
+                <span class="ts">0:59</span> Switch to the heatwave cooling
+                comparison. ThermoAI runs the options under the same seed. The
+                physics controller uses about 295.43 kilowatt-hours with zero
+                sampled minutes outside the limits.
+              </li>
+              <li>
+                <span class="ts">1:14</span> Now ask about a motor drawing seven
+                kilowatts for three hours. The Copilot adapter returns
+                twenty-one kilowatt-hours and a source. The Hub uses the
+                existing calculator.
+              </li>
+              <li>
+                <span class="ts">1:28</span> Condition c03 takes a different
+                path. The adapter reads a verified microscopy benchmark archive.
+                The displayed overlap difference comes from twenty synthetic
+                images already evaluated.
+              </li>
+              <li>
+                <span class="ts">1:42</span> The router selects a typed adapter.
+                Missing quantities trigger a question. The browser worker
+                executes supported Python functions on the visitor’s device,
+                then hands a structured result back to the interface.
+              </li>
+              <li>
+                <span class="ts">1:59</span> The revised deterministic path
+                passed all thirty repeated integration cases. The earlier
+                local-model route passed fourteen. The measured difference
+                informed the public routing choice.
+              </li>
+              <li>
+                <span class="ts">2:14</span> These checks show that the tools
+                connect faithfully. An industrial deployment would also need
+                representative user requests and independent physical
+                measurements.
+              </li>
+            </ol>
+            <a href="../assets/studies/hub-script.txt" class=""
+              >Download English script</a
+            >
+          </details>
+        </section>
+      </div>
+      <section id="architecture" class="wrap section">
+        <p class="eyebrow">Technical implementation</p>
+        <h2>How it works</h2>
+        <p class="summary">
+          Deterministic rules detect the task or honour an explicit tool choice.
+          The registry defines the required fields, bounds and units. Missing
+          fields prompt a clarification. Native adapters call the scientific
+          services. The browser runs the packaged Python functions in a
+          WebAssembly worker.
+        </p>
+        <figure class="diagram">
+          <img
+            src="../assets/studies/hub-architecture.svg"
+            loading="lazy"
+            alt="Request — Free text or explicit tool / Router &amp; schema — Select, validate or clarify / Pipeline / cooling — H2PipeBench / ThermoAI / Energy / microscopy — Copilot / archive lookup / Typed result — Units, samples and source / Report — Browser plot and JSON"
+          />
+          <figcaption>
+            <a href="../assets/studies/hub-architecture.svg" class=""
+              >Open full-size architecture diagram</a
+            >
+          </figcaption>
+        </figure>
+        <details>
+          <summary>Algorithms and mathematical methods</summary>
+          <p>
+            H2PipeBench solves the pressure trajectory, ThermoAI compares
+            controllers and Copilot checks energy requests. The microscopy
+            adapter verifies the public archive checksum and reads a benchmark
+            row. A separate native local-model router was evaluated on the same
+            supported actions.
+          </p>
+        </details>
+        <details>
+          <summary>Technology and source</summary>
+          <p>Python · Pydantic · FastAPI · Pyodide</p>
+          <a
+            href="https://github.com/dimitrispasias57-eng/EngineeringAIHub"
+            class=""
+            >Inspect the implementation</a
+          >
+        </details>
+      </section>
+      <section id="evidence" class="wrap section">
+        <div class="pair">
+          <div>
+            <p class="eyebrow">Verification</p>
+            <h2>What the results show</h2>
+            <p>
+              Updated rules passed 30/30 on a repeated integration set. The
+              earlier local-model route passed 14/30. The adapter checks matched
+              51 native pressures, 12 controller metrics and three microscopy
+              archive values. All four downloaded reports matched their native
+              responses in the integration audit.
+            </p>
+          </div>
+          <figure>
+            <img
+              class="chart"
+              src="../assets/studies/hub-chart.svg"
+              loading="lazy"
+              alt="Correct tool and outcome. Previous local model 14 / 30, Updated public rules 30 / 30"
+            />
+            <figcaption>
+              <a
+                href="https://github.com/dimitrispasias57-eng/EngineeringAIHub/blob/main/evaluations/career_results.json"
+                class=""
+                >Read the underlying evidence</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+        <div class="prose">
+          <h3>Limits of the evidence</h3>
+          <p>
+            The routing sample covers four known tasks. Solver agreement tests
+            faithful integration. Accuracy on a field installation needs
+            independent measurements. The microscopy adapter only reads existing
+            results.
+          </p>
+        </div>
+        <details>
+          <summary>Contribution and AI assistance</summary>
+          <p>
+            I directed this independent portfolio project and present the
+            assumptions, comparisons and reproducible checks. Development, test
+            construction and documentation used extensive AI coding assistance.
+            The evidence below can be inspected independently.
+          </p>
+        </details>
+        <details>
+          <summary>Possible next study</summary>
+          <p>
+            Test independently phrased requests from prospective users and
+            extend the tool registry when a new numerical service has a
+            documented contract.
+          </p>
+        </details>
+      </section>
+      <section class="wrap preview">
+        <details>
+          <summary>Original short preview · desktop recording</summary>
+          <video controls playsinline preload="none" poster="../assets/hub.png">
+            <source src="../assets/hub.mp4" type="video/mp4" />
+            <track
+              kind="captions"
+              src="../assets/hub.vtt"
+              srclang="en"
+              label="English"
+              default
+            />
+          </video>
+        </details>
+      </section>
+      <section class="wrap section">
+        <h2>Explore the portfolio</h2>
+        <div class="files">
+          <a href="thermo.html" class="">ThermoAI</a
+          ><a href="copilot.html" class="">Engineering AI Copilot</a
+          ><a href="pipe.html" class="">H2PipeBench</a
+          ><a href="micro.html" class="">MicroStructAI</a>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="wrap files">
+        <a href="../index.html">Dimitris Pasias, PhD</a
+        ><a href="https://github.com/dimitrispasias57-eng/EngineeringPortfolio"
+          >Website source</a
+        ><a
+          href="https://github.com/dimitrispasias57-eng/EngineeringPortfolio/blob/main/AUDIT.md"
+          >Verification record</a
+        ><a href="mailto:pasias18@hotmail.com">Email</a>
+      </div>
+    </footer>
+  </body>
+</html>

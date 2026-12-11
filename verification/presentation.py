@@ -17,7 +17,8 @@ def check_film(page, context):
     captions = context.request.get(urljoin(page.url, film.locator("track").get_attribute("src")))
     assert captions.ok
     cue_text = " ".join(line for line in captions.text().splitlines() if line and "-->" not in line and line != "WEBVTT")
-    assert cue_text == " ".join(line.split(" ", 1)[1] for line in transcript)
+    spoken = " ".join(" ".join(line.split()[1:]) for line in transcript)
+    assert cue_text == spoken
     duration = film.evaluate("""async v => {
       v.muted = true;
       v.textTracks[0].mode = 'hidden';
