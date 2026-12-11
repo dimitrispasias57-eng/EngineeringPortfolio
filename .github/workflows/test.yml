@@ -11,6 +11,7 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
         with:
           version: "0.13.13"
+          cache-dependency-glob: ".github/workflows/test.yml"
       - run: uv venv --python 3.12
       - run: uv pip install playwright==1.65.3
       - run: .venv/bin/python -m playwright install --with-deps chromium
