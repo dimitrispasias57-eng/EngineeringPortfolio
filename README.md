@@ -35,6 +35,8 @@ The [homepage](index.html) links to the [ThermoAI](studies/thermo.html), [Hub](s
 
 ### Record an optional voice track
 
+Each project also has a separate beginner video linked near the top of its case study. The five beginner videos use simple drawings, real application screens and an English synthetic voice. Their MP4s, captions and time-coded scripts are in [assets/beginner](assets/beginner). To record a replacement voice, use the matching script and the procedure below.
+
 Open the relevant film and its matching `assets/studies/*-script.txt`. Record the script in your own voice starting at 00:00. Start each paragraph at its printed time and finish within that interval. Export the complete recording as WAV. For example, from the website root run the following command using FFmpeg.
 
 ```sh

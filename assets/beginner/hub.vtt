@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.875
+Which helper should do this job?
+
+00:00:03.875 --> 00:00:10.750
+Imagine a box of tools. You pick a tool by looking at the job you want to do.
+
+00:00:10.750 --> 00:00:18.875
+The Hub is like that box. You ask it a question, and it picks a computer tool for the job.
+
+00:00:18.875 --> 00:00:28.750
+One tool works with pipes, one with cooling, one with energy questions, and one looks up saved picture results.
+
+00:00:28.750 --> 00:00:36.750
+Let's ask about gas moving through a pipe. How long is the pipe? How wide is it?
+
+00:00:36.750 --> 00:00:44.250
+Those numbers matter. A helper with a missing number can ask us for it before doing the sums.
+
+00:00:44.250 --> 00:00:54.250
+With the numbers in place, the Hub sends them to the pipe tool. The pipe tool works out how the push of the gas changes.
+
+00:00:54.250 --> 00:01:03.625
+This is the answer on the real screen. Follow the line from left to right, like walking from one end of the pipe to the other.
+
+00:01:03.625 --> 00:01:10.500
+The line goes down. In this example the gas pushes less hard at the far end.
+
+00:01:10.500 --> 00:01:18.125
+We can save a little report. It keeps the numbers we put in and the answer we got together.
+
+00:01:18.125 --> 00:01:26.375
+How could we check that the Hub passed the numbers along correctly? We could give them straight to the pipe tool too.
+
+00:01:26.375 --> 00:01:34.750
+We tried that. The two paths gave the same answer at all fifty-one places we checked in the pretend pipe.
+
+00:01:34.750 --> 00:01:43.500
+That checks the handoff. To check a real pipe, engineers would need measurements from the pipe itself.

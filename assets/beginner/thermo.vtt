@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.625
+How do we keep a room of computers cool?
+
+00:00:04.625 --> 00:00:11.750
+Have you ever felt the warm air coming out of a computer? That warmth has to go somewhere.
+
+00:00:11.750 --> 00:00:18.500
+Now picture a whole room full of busy computers. All of them are making heat.
+
+00:00:18.500 --> 00:00:26.750
+ThermoAI makes a pretend room inside a computer. We can try things there and see what happens.
+
+00:00:26.750 --> 00:00:35.500
+Let's give our pretend room a hot afternoon. The computers have jobs to do, and a cooler carries heat away.
+
+00:00:35.500 --> 00:00:43.500
+One cooling rule waits until the room gets warm. Another looks ahead and can start cooling sooner.
+
+00:00:43.500 --> 00:00:51.250
+We can play the very same afternoon twice. That makes it fair to compare the two rules.
+
+00:00:51.250 --> 00:00:59.375
+Here is the real app showing its pretend room. The line tells us how warm the room is as time goes by.
+
+00:00:59.375 --> 00:01:07.500
+It can also make a guess about how warm the room will be in half an hour. That guess is called a forecast.
+
+00:01:07.500 --> 00:01:14.250
+We check a guess by waiting until that time in the pretend day and seeing how close it came.
+
+00:01:14.250 --> 00:01:23.250
+Imagine switching the cooler off all day. It would use less electricity. What might happen to the computers?
+
+00:01:23.250 --> 00:01:31.375
+They could get too hot! So we count both the electricity used and how long the room gets too warm.
+
+00:01:31.375 --> 00:01:41.625
+In our pretend days, a better guess about temperature did not clearly save electricity. A real room would need its own checks.

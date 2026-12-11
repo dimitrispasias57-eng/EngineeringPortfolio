@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.125
+What if a helper needs one more clue?
+
+00:00:04.125 --> 00:00:11.000
+Imagine a little motor turning a wheel. It uses electricity while it runs.
+
+00:00:11.000 --> 00:00:20.375
+If I tell you how fast it uses electricity, can you tell me how much it used altogether? What is our missing clue?
+
+00:00:20.375 --> 00:00:28.375
+Time! Running for three hours uses more than running for just one hour at the same steady power.
+
+00:00:28.375 --> 00:00:36.625
+Here is a motor that uses seven blocks of energy each hour. Each block stands for one kilowatt-hour.
+
+00:00:36.625 --> 00:00:45.375
+After one hour we have seven. After two we have fourteen. After three we have twenty-one.
+
+00:00:45.375 --> 00:00:55.500
+The Copilot uses a calculator to do that counting. If we leave out the time, it can ask us how long the motor ran.
+
+00:00:55.500 --> 00:01:05.125
+Here is the real Copilot asking for a clue about a cooling machine. This machine uses electricity to move heat out of a room.
+
+00:01:05.125 --> 00:01:12.625
+How much heat can it move for each bit of electricity it uses? The helper needs that number.
+
+00:01:12.625 --> 00:01:22.375
+In this example, the machine moves three bits of heat for each bit of electricity. Now the helper can finish the sum.
+
+00:01:22.375 --> 00:01:30.500
+Look at the answer. Moving sixty blocks of heat took twenty blocks of electricity in our example.
+
+00:01:30.500 --> 00:01:39.500
+How can we check? Three groups of twenty make sixty. And we can open the note that explains the rule.
+
+00:01:39.500 --> 00:01:50.000
+For a question its notes cover, the helper can point to the page. If the clues are missing, asking a question is a good answer.

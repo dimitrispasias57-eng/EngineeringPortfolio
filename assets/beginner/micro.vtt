@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.250
+Can a computer trace a tiny shape?
+
+00:00:04.250 --> 00:00:11.250
+Try drawing a circle in the air with your finger. You just traced the edge of a shape.
+
+00:00:11.250 --> 00:00:18.500
+Scientists do something like that in pictures of tiny things, such as red blood cells.
+
+00:00:18.500 --> 00:00:27.750
+MicroStructAI is a computer helper that tries to trace an edge. Today we give it a pretend picture of a ring.
+
+00:00:27.750 --> 00:00:33.625
+Imagine the picture is made from lots of little squares, like a mosaic.
+
+00:00:33.625 --> 00:00:42.125
+The helper picks the squares it thinks belong to the shape. Colour them in and you get what scientists call a mask.
+
+00:00:42.125 --> 00:00:50.750
+The outside edge of the coloured patch is its outline. Now we have a line we can lay over the first picture.
+
+00:00:50.750 --> 00:01:00.250
+This is the real app with the pretend ring. First you see the picture, then the filled shape, then one laid over the other.
+
+00:01:00.250 --> 00:01:07.500
+Does the coloured edge follow the ring all the way around? Someone needs to look closely.
+
+00:01:07.500 --> 00:01:16.625
+Here the computer has suggested one shape. A person still has to check it before the app releases measurements.
+
+00:01:16.625 --> 00:01:26.000
+Here is a different game we use to test ways of finding shapes. We draw pretend pictures and keep the answer shapes.
+
+00:01:26.000 --> 00:01:35.125
+Then we lay a computer's shape over an answer shape. The more the two cover the same squares, the closer the match.
+
+00:01:35.125 --> 00:01:44.000
+A good match on a pretend picture helps us test the software. It cannot tell us whether a person is healthy.

@@ -54,6 +54,7 @@
           </p>
           <div class="actions">
             <a href="../copilot.html" class="button">Open live demo</a
+            ><a href="#first-look">Beginner video · 1:50</a
             ><a href="#walkthrough" class="">Watch walkthrough · 2:03</a
             ><a href="../assets/studies/copilot.pdf" class=""
               >Download case study (PDF)</a
@@ -193,6 +194,41 @@
           </details>
         </section>
       </div>
+      <section id="first-look" class="wrap section" aria-labelledby="first-look-title">
+        <p class="eyebrow">Beginner video</p>
+        <h2 id="first-look-title">What if a helper needs one more clue?</h2>
+        <div class="media-grid">
+          <video class="video" controls playsinline preload="none"
+            poster="../assets/beginner/copilot.jpg" aria-label="Engineering AI Copilot beginner video">
+            <source src="../assets/beginner/copilot.mp4" type="video/mp4" />
+            <track kind="captions" src="../assets/beginner/copilot.vtt" srclang="en" label="English" />
+          </video>
+          <div>
+            <p>Count a motor’s energy in blocks and find the missing clue in a cooling puzzle.</p>
+            <p class="sub">1:50 · English synthetic narration and captions</p>
+            <a href="../assets/beginner/copilot.mp4" download>Download the video (MP4)</a>
+          </div>
+        </div>
+        <details>
+          <summary>Read the beginner video transcript</summary>
+          <ol class="transcript">
+              <li><span class="ts">0:00</span> What if a helper needs one more clue?</li>
+              <li><span class="ts">0:04</span> Imagine a little motor turning a wheel. It uses electricity while it runs.</li>
+              <li><span class="ts">0:11</span> If I tell you how fast it uses electricity, can you tell me how much it used altogether? What is our missing clue?</li>
+              <li><span class="ts">0:20</span> Time! Running for three hours uses more than running for just one hour at the same steady power.</li>
+              <li><span class="ts">0:28</span> Here is a motor that uses seven blocks of energy each hour. Each block stands for one kilowatt-hour.</li>
+              <li><span class="ts">0:36</span> After one hour we have seven. After two we have fourteen. After three we have twenty-one.</li>
+              <li><span class="ts">0:45</span> The Copilot uses a calculator to do that counting. If we leave out the time, it can ask us how long the motor ran.</li>
+              <li><span class="ts">0:55</span> Here is the real Copilot asking for a clue about a cooling machine. This machine uses electricity to move heat out of a room.</li>
+              <li><span class="ts">1:05</span> How much heat can it move for each bit of electricity it uses? The helper needs that number.</li>
+              <li><span class="ts">1:12</span> In this example, the machine moves three bits of heat for each bit of electricity. Now the helper can finish the sum.</li>
+              <li><span class="ts">1:22</span> Look at the answer. Moving sixty blocks of heat took twenty blocks of electricity in our example.</li>
+              <li><span class="ts">1:30</span> How can we check? Three groups of twenty make sixty. And we can open the note that explains the rule.</li>
+              <li><span class="ts">1:39</span> For a question its notes cover, the helper can point to the page. If the clues are missing, asking a question is a good answer.</li>
+          </ol>
+          <a href="../assets/beginner/copilot-script.txt" download>Download the English narration script</a>
+        </details>
+      </section>
       <section id="architecture" class="wrap section">
         <p class="eyebrow">Technical implementation</p>
         <h2>How it works</h2>

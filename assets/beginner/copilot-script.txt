@@ -1,0 +1,28 @@
+Engineering AI Copilot | First look
+English synthetic narration
+
+0:00  What if a helper needs one more clue?
+
+0:04  Imagine a little motor turning a wheel. It uses electricity while it runs.
+
+0:11  If I tell you how fast it uses electricity, can you tell me how much it used altogether? What is our missing clue?
+
+0:20  Time! Running for three hours uses more than running for just one hour at the same steady power.
+
+0:28  Here is a motor that uses seven blocks of energy each hour. Each block stands for one kilowatt-hour.
+
+0:36  After one hour we have seven. After two we have fourteen. After three we have twenty-one.
+
+0:45  The Copilot uses a calculator to do that counting. If we leave out the time, it can ask us how long the motor ran.
+
+0:55  Here is the real Copilot asking for a clue about a cooling machine. This machine uses electricity to move heat out of a room.
+
+1:05  How much heat can it move for each bit of electricity it uses? The helper needs that number.
+
+1:12  In this example, the machine moves three bits of heat for each bit of electricity. Now the helper can finish the sum.
+
+1:22  Look at the answer. Moving sixty blocks of heat took twenty blocks of electricity in our example.
+
+1:30  How can we check? Three groups of twenty make sixty. And we can open the note that explains the rule.
+
+1:39  For a question its notes cover, the helper can point to the page. If the clues are missing, asking a question is a good answer.

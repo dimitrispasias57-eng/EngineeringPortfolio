@@ -58,6 +58,7 @@
               href="https://microstructai-native-rbc-v11.streamlit.app/"
               class="button"
               >Open live demo</a
+            ><a href="#first-look">Beginner video · 1:44</a
             ><a href="#walkthrough" class="">Watch walkthrough · 1:18</a
             ><a href="../assets/studies/micro.pdf" class=""
               >Download case study (PDF)</a
@@ -186,6 +187,41 @@
           </details>
         </section>
       </div>
+      <section id="first-look" class="wrap section" aria-labelledby="first-look-title">
+        <p class="eyebrow">Beginner video</p>
+        <h2 id="first-look-title">Can a computer trace a tiny shape?</h2>
+        <div class="media-grid">
+          <video class="video" controls playsinline preload="none"
+            poster="../assets/beginner/micro.jpg" aria-label="MicroStructAI beginner video">
+            <source src="../assets/beginner/micro.mp4" type="video/mp4" />
+            <track kind="captions" src="../assets/beginner/micro.vtt" srclang="en" label="English" />
+          </video>
+          <div>
+            <p>Trace a pretend ring, colour in its shape and see what a person needs to check.</p>
+            <p class="sub">1:44 · English synthetic narration and captions</p>
+            <a href="../assets/beginner/micro.mp4" download>Download the video (MP4)</a>
+          </div>
+        </div>
+        <details>
+          <summary>Read the beginner video transcript</summary>
+          <ol class="transcript">
+              <li><span class="ts">0:00</span> Can a computer trace a tiny shape?</li>
+              <li><span class="ts">0:04</span> Try drawing a circle in the air with your finger. You just traced the edge of a shape.</li>
+              <li><span class="ts">0:11</span> Scientists do something like that in pictures of tiny things, such as red blood cells.</li>
+              <li><span class="ts">0:18</span> MicroStructAI is a computer helper that tries to trace an edge. Today we give it a pretend picture of a ring.</li>
+              <li><span class="ts">0:27</span> Imagine the picture is made from lots of little squares, like a mosaic.</li>
+              <li><span class="ts">0:33</span> The helper picks the squares it thinks belong to the shape. Colour them in and you get what scientists call a mask.</li>
+              <li><span class="ts">0:42</span> The outside edge of the coloured patch is its outline. Now we have a line we can lay over the first picture.</li>
+              <li><span class="ts">0:50</span> This is the real app with the pretend ring. First you see the picture, then the filled shape, then one laid over the other.</li>
+              <li><span class="ts">1:00</span> Does the coloured edge follow the ring all the way around? Someone needs to look closely.</li>
+              <li><span class="ts">1:07</span> Here the computer has suggested one shape. A person still has to check it before the app releases measurements.</li>
+              <li><span class="ts">1:16</span> Here is a different game we use to test ways of finding shapes. We draw pretend pictures and keep the answer shapes.</li>
+              <li><span class="ts">1:26</span> Then we lay a computer&#x27;s shape over an answer shape. The more the two cover the same squares, the closer the match.</li>
+              <li><span class="ts">1:35</span> A good match on a pretend picture helps us test the software. It cannot tell us whether a person is healthy.</li>
+          </ol>
+          <a href="../assets/beginner/micro-script.txt" download>Download the English narration script</a>
+        </details>
+      </section>
       <section id="architecture" class="wrap section">
         <p class="eyebrow">Technical implementation</p>
         <h2>How it works</h2>

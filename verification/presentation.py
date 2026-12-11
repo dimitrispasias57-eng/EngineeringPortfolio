@@ -5,15 +5,16 @@ from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 
 
-def check_film(page, context):
-    film = page.locator("video").first
+def check_film(page, context, section_id):
+    section = page.locator(section_id)
+    film = section.locator("video")
     assert film.get_attribute("preload") == "none"
     assert film.get_attribute("autoplay") is None
-    disclosure = page.locator("details").filter(has=page.locator(".transcript"))
+    disclosure = section.locator("details").filter(has=page.locator(".transcript"))
     disclosure.locator("summary").focus()
     page.keyboard.press("Enter")
     assert disclosure.get_attribute("open") is not None
-    transcript = page.locator(".transcript li").all_text_contents()
+    transcript = disclosure.locator(".transcript li").all_text_contents()
     captions = context.request.get(urljoin(page.url, film.locator("track").get_attribute("src")))
     assert captions.ok
     cue_text = " ".join(line for line in captions.text().splitlines() if line and "-->" not in line and line != "WEBVTT")
@@ -35,7 +36,15 @@ def check_film(page, context):
     assert timeline and all(b > a for a, b in timeline)
     assert timeline[0][0] == 0 and abs(timeline[-1][1] - duration) < .3
     assert all(timeline[i][0] == timeline[i-1][1] for i in range(1,len(timeline)))
-    print(f"{page.title()} | {duration:.1f} s | {len(timeline)} caption cues", flush=True)
+    script = disclosure.locator("a[href$='-script.txt']")
+    download = context.request.get(urljoin(page.url, script.get_attribute("href")))
+    assert download.ok
+    if section_id == "#first-look":
+        assert 0 < duration <= 300
+        assert film.evaluate("v => v.captureStream().getAudioTracks().length") == 1
+        script_body = download.text().splitlines()[3:]
+        assert " ".join(line.split("  ", 1)[1] for line in script_body if line) == spoken
+    print(f"{page.title()} {section_id} | {duration:.1f} s | {len(timeline)} caption cues", flush=True)
 
 
 def main():
@@ -75,9 +84,10 @@ def main():
                 response = context.request.get(urljoin(url, pdf.get_attribute("href")))
                 assert response.ok and response.body().startswith(b"%PDF-")
                 assert page.get_by_role("link", name="Open live demo").is_visible()
-            script = page.locator("a[href$='-script.txt']").first
-            assert context.request.get(urljoin(url,script.get_attribute("href"))).ok
-            check_film(page, context)
+                beginner_link = page.get_by_role("link", name="Beginner video", exact=False)
+                assert beginner_link.get_attribute("href") == "#first-look"
+                check_film(page, context, "#first-look")
+            check_film(page, context, "#overview" if url == base else "#walkthrough")
         assert not errors, errors
         browser.close()
 
