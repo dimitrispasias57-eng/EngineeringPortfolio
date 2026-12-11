@@ -1,1 +1,75 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering AI projects by Dimitris Pasias. Try the simulations and inspect the evidence."><title>Engineering AI Hub · Dimitris Pasias</title><link rel="icon" href="data:,"><link rel="stylesheet" href="site.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="./"><span>DP</span>Dimitris Pasias</a><nav aria-label="Portfolio"><a href="./#projects">Projects</a><a href="assets/dimitris-pasias-cv.pdf">CV</a><a href="./#contact">Contact</a></nav></div></header><main id="main" class="wrap lab" data-app="hub"><p class="kicker">Interactive browser demo</p><h1>Engineering AI Hub</h1><p class="intro">Route a request to one of four engineering applications. Calculations run on this device. Microscopy retrieves archived synthetic results.</p><form class="paper" id="form"><label for="example">Example request</label><select id="example"><option value="Calculate pipeline pressure drop for 50 km, 500 mm, 8 MPa absolute, 313.15 K, 6 kg/s and 20 µm roughness.">Pipeline pressure profile</option><option value="Compare cooling strategies for a heatwave at seed 61">Cooling under a heatwave</option><option value="How many kWh for a motor drawing 7 kW for 3 hours?">Cited energy calculation</option><option value="Show segmentation benchmark condition c03">Microscopy benchmark</option><option value="Pipe diameter 150 mm and length 2 km">Missing pipe measurements</option></select><label for="scope">Application</label><select id="scope"><option value="">Choose from my request</option><option value="pipeline">H2PipeBench</option><option value="cooling">ThermoAI</option><option value="copilot">Engineering AI Copilot</option><option value="microscopy">MicroStructAI archive</option></select><label for="question">Your engineering request</label><textarea id="question" maxlength="2000" required>Calculate pipeline pressure drop for 50 km, 500 mm, 8 MPa absolute, 313.15 K, 6 kg/s and 20 µm roughness.</textarea><button id="submit">Run request</button><p class="small">On the first run, your browser downloads Python and the packages this tool needs. Questions stay in this tab.</p></form><p id="status" role="status"></p><section id="out" class="paper" hidden aria-label="Result"></section></main><script src="client.js" defer></script><script src="lab.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Engineering AI projects by Dimitris Pasias. Try the simulations and inspect the evidence."
+    />
+    <title>Engineering AI Hub · Dimitris Pasias</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./"><span>DP</span>Dimitris Pasias</a>
+        <nav aria-label="Portfolio">
+          <a href="./#projects">Projects</a
+          ><a href="assets/dimitris-pasias-cv.pdf">CV</a
+          ><a href="./#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap lab" data-app="hub">
+      <p class="kicker">Interactive browser demo</p>
+      <h1>Engineering AI Hub</h1>
+      <p class="intro">
+        Route a request to one of four engineering applications. Calculations
+        run on this device. Microscopy retrieves archived synthetic results.
+      </p>
+      <form class="paper" id="form">
+        <label for="example">Example request</label
+        ><select id="example">
+          <option
+            value="Calculate pipeline pressure drop for 50 km, 500 mm, 8 MPa absolute, 313.15 K, 6 kg/s and 20 µm roughness."
+          >
+            Pipeline pressure profile
+          </option>
+          <option value="Compare cooling strategies for a heatwave at seed 61">
+            Cooling under a heatwave
+          </option>
+          <option selected value="How many kWh for a motor drawing 7 kW for 3 hours?">
+            Cited energy calculation
+          </option>
+          <option value="Show segmentation benchmark condition c03">
+            Microscopy benchmark
+          </option>
+          <option value="Pipe diameter 150 mm and length 2 km">
+            Missing pipe measurements
+          </option></select
+        ><label for="scope">Application</label
+        ><select id="scope">
+          <option value="">Choose from my request</option>
+          <option value="pipeline">H2PipeBench</option>
+          <option value="cooling">ThermoAI</option>
+          <option value="copilot">Engineering AI Copilot</option>
+          <option value="microscopy">MicroStructAI archive</option></select
+        ><label for="question">Your engineering request</label
+        ><textarea id="question" maxlength="2000" required>
+How many kWh for a motor drawing 7 kW for 3 hours?</textarea
+        ><button id="submit" disabled>Run request</button>
+        <p class="small">
+          On the first run, your browser downloads Python and the packages this
+          tool needs. The first pipeline calculation took about 38 seconds on our test device. Questions stay in this tab.
+        </p>
+      </form>
+      <p id="status" role="status"></p>
+      <section id="out" class="paper" hidden aria-label="Result"></section>
+    </main>
+    <script src="client.js" defer></script>
+    <script src="lab.js" defer></script>
+  </body>
+</html>

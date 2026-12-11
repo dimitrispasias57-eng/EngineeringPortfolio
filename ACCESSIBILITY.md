@@ -1,6 +1,20 @@
 # Portfolio access and hosting
 
-## What a visitor can open
+## Published access verified on 11 December 2026
+
+The [public portfolio](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/) serves the CV, three captioned recordings, source links and live demos. The three flagship tools use GitHub Pages for HTTPS delivery and Pyodide from jsDelivr for browser computation. Each runs in a private browser worker. Visitors need a modern browser, JavaScript and a connection for the initial download. They need no account, API key, installation or payment. The author's computer can be offline. Static hosting has no application sleep timer. The provider's free quotas still apply.
+
+| Project and public repository | Anonymous public application | Visible evidence and boundaries |
+|---|---|---|
+| [ThermoAI](https://github.com/dimitrispasias57-eng/ThermoAI) | [Cooling dashboard](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/thermo/) runs simulations and conditional forecasts and exports a JSON report. | Replayed a changed seed, load and ambient offset. The export matched native controller metrics, telemetry samples and anomaly alerts. The model-comparison table is archived. |
+| [Engineering AI Copilot](https://github.com/dimitrispasias57-eng/EngineeringAICopilot) | [Deterministic assistant](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/copilot.html) answers from the published notes, calculates energy and downloads Markdown. | Verified note selection, citations, clarification, calculation and unsupported requests. The recording demonstrates the optional native Qwen model. |
+| [Engineering AI Hub](https://github.com/dimitrispasias57-eng/EngineeringAIHub) | [Browser workbench](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/hub.html) routes requests and executes the public solver, cooling and Copilot tools. | Pressure matched all 51 native profile points. The microscope tool retrieves archived public metrics. A new-image request returns unavailable. Reports are generated for the visitor's tab. |
+| [H2PipeBench](https://github.com/dimitrispasias57-eng/H2PipeBench) | [Existing hosted simulator](https://h2pipebench.streamlit.app/) | Anonymous visitor wake and default computation verified below. |
+| [MicroStructAI Native RBC](https://github.com/dimitrispasias57-eng/microstructai-native-rbc-cloud-v11) | [Existing hosted research demo](https://microstructai-native-rbc-v11.streamlit.app/) | Anonymous visitor wake and synthetic demonstration verified below. The separate public benchmark provides precomputed comparative evidence. |
+
+One run in fresh Edge browser contexts with a 390-pixel touch viewport took 2.4 seconds from navigation through a Copilot calculation, 3.8 seconds to ThermoAI's first synthetic run and 38.1 seconds to a Hub pipeline result. These are single-device observations on a desktop emulating a phone viewport. Connection, processor and cache affect loading time.
+
+## Initial inventory and local requirements
 
 The initial inventory on 11 December 2026 found public source, documentation and research applications for the projects below. A repository lets a visitor inspect code. A recorded walkthrough shows a previous session. An archive lookup retrieves previously computed measurements. A live calculation runs again when its inputs change.
 

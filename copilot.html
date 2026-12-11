@@ -1,1 +1,83 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Engineering AI projects by Dimitris Pasias. Try the simulations and inspect the evidence."><title>Engineering AI Copilot · Dimitris Pasias</title><link rel="icon" href="data:,"><link rel="stylesheet" href="site.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="./"><span>DP</span>Dimitris Pasias</a><nav aria-label="Portfolio"><a href="./#projects">Projects</a><a href="assets/dimitris-pasias-cv.pdf">CV</a><a href="./#contact">Contact</a></nav></div></header><main id="main" class="wrap lab" data-app="copilot"><p class="kicker">Interactive browser demo</p><h1>Engineering AI Copilot</h1><p class="intro">Ask the deterministic assistant about constant-load electricity or heat removal. Select a reference note, check the units and open the sources behind an answer.</p><form class="paper" id="form"><label for="example">Example request</label><select id="example"><option value="How many kWh for a fan drawing 375 W for 48 minutes?">Calculate electricity</option><option value="A chiller removes 30 kW of heat for 2 hours. How many electrical kWh?">Ask for missing efficiency</option><option value="A chiller removes 30 kW of heat for 2 hours with COP 3. How many electrical kWh?">Supply the efficiency</option><option value="How do I convert kW and minutes to kWh?">Explain the formula</option><option value="What electricity tariff should I pay per kWh?">Outside the scope</option></select><label for="scope">Reference documents</label><select id="scope"><option value="both">Both engineering notes</option><option value="energy.md">Electrical energy at constant power</option><option value="heat-removal.md">Heat removal and cooling electricity</option></select><p class="small">Read the <a href="notes/energy.md">electrical energy note</a> or the <a href="notes/heat-removal.md">cooling note</a>.</p><label for="question">Your engineering request</label><textarea id="question" maxlength="2000" required>How many kWh for a fan drawing 375 W for 48 minutes?</textarea><button id="submit">Run request</button><p class="small">On the first run, your browser downloads Python and the packages this tool needs. Questions stay in this tab.</p></form><p id="status" role="status"></p><section id="out" class="paper" hidden aria-label="Result"></section></main><script src="client.js" defer></script><script src="lab.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Engineering AI projects by Dimitris Pasias. Try the simulations and inspect the evidence."
+    />
+    <title>Engineering AI Copilot · Dimitris Pasias</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./"><span>DP</span>Dimitris Pasias</a>
+        <nav aria-label="Portfolio">
+          <a href="./#projects">Projects</a
+          ><a href="assets/dimitris-pasias-cv.pdf">CV</a
+          ><a href="./#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap lab" data-app="copilot">
+      <p class="kicker">Interactive browser demo</p>
+      <h1>Engineering AI Copilot</h1>
+      <p class="intro">
+        Ask the deterministic assistant about constant-load electricity or heat
+        removal. Select a reference note, check the units and open the sources
+        behind an answer.
+      </p>
+      <form class="paper" id="form">
+        <label for="example">Example request</label
+        ><select id="example">
+          <option value="How many kWh for a fan drawing 375 W for 48 minutes?">
+            Calculate electricity
+          </option>
+          <option
+            value="A chiller removes 30 kW of heat for 2 hours. How many electrical kWh?"
+          >
+            Ask for missing efficiency
+          </option>
+          <option
+            value="A chiller removes 30 kW of heat for 2 hours with COP 3. How many electrical kWh?"
+          >
+            Supply the efficiency
+          </option>
+          <option value="How do I convert kW and minutes to kWh?">
+            Explain the formula
+          </option>
+          <option value="What electricity tariff should I pay per kWh?">
+            Outside the scope
+          </option></select
+        ><label for="scope">Reference documents</label
+        ><select id="scope">
+          <option value="both">Both engineering notes</option>
+          <option value="energy.md">Electrical energy at constant power</option>
+          <option value="heat-removal.md">
+            Heat removal and cooling electricity
+          </option>
+        </select>
+        <p class="small">
+          Read the <a href="notes/energy.md">electrical energy note</a> or the
+          <a href="notes/heat-removal.md">cooling note</a>.
+        </p>
+        <label for="question">Your engineering request</label
+        ><textarea id="question" maxlength="2000" required>
+How many kWh for a fan drawing 375 W for 48 minutes?</textarea
+        ><button id="submit" disabled>Run request</button>
+        <p class="small">
+          On the first run, your browser downloads Python and the packages this
+          tool needs. Questions stay in this tab.
+        </p>
+      </form>
+      <p id="status" role="status"></p>
+      <section id="out" class="paper" hidden aria-label="Result"></section>
+    </main>
+    <script src="client.js" defer></script>
+    <script src="lab.js" defer></script>
+  </body>
+</html>
